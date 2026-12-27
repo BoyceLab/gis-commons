@@ -1,53 +1,80 @@
-# GIS Commons
+---
+title: Geography and health
+hide: [navigation, toc, path]
+---
 
-GIS Commons connects maps, stories and practical research guidance for ALS and other neurodegenerative diseases. Explore public GeoALS tools, learn how geographic information systems (GIS) work, and examine environmental exposures with attention to evidence, study design and data standards.
+<div class="gc-home" markdown="1">
+<div class="gc-hero" markdown="1">
+<div class="gc-intro" markdown="1">
 
-<div class="cards" markdown>
-<div class="card" markdown>
-### [Start here](start/gis-basics.md)
-What GIS is, the ideas behind every map, and learning paths for advocates, clinic teams, researchers and data scientists.
-</div>
-<div class="card" markdown>
-### [Maps and videos](maps/tools.md)
-The ALS Clinic Advisor, the Glen Rouse ALS Legislative Viewer, the ALS Geospatial Hub, and a [gallery of every video on the ALS Geospatial Hub channel](maps/videos.md) with descriptions.
-</div>
-<div class="card" markdown>
-### [Esri toolbox](esri/tools.md)
-ArcGIS tools, Esri learning resources including StoryMaps, and [training with GeoALS experts](grants/training.md).
-</div>
-<div class="card" markdown>
-### [Standards and ontologies](standards/overview.md)
-How place, residential history and environmental context are represented in open standards, and the communities that maintain them.
-</div>
-<div class="card" markdown>
-### [Environmental mapping](environment/overview.md)
-Six ALS exposure examples, ways to examine them, environmental data sources and supporting research references.
-</div>
-<div class="card" markdown>
-### [Grant toolkit](grants/index.md)
-Project ideas, expert-led training, adaptable proposal language, budget examples and letter templates for geographic research partnerships.
-</div>
-<div class="card" markdown>
-### [StoryMaps](maps/storymaps.md)
-Read published stories about access to ALS care and advocacy, with interactive maps and context from their authors.
+<p class="gc-kicker">Geographic information systems</p>
+
+# Place, environment <br>and health
+
+Explore how researchers use maps to study access to care and environmental exposures in ALS and other neurodegenerative diseases.
+
+<div class="gc-actions" markdown="1">
+
+[Browse resources](resources/index.md){ .gc-action }
+[Start with GIS basics](start/gis-basics.md){ .gc-text-link }
+
 </div>
 </div>
+<div class="gc-map" role="img" aria-label="Illustrative map of a river valley connecting a home, a workplace and a clinic. All locations are fictional."></div>
+</div>
 
-## Who this site serves
+<section class="gc-browse" markdown="1">
+<div class="gc-section-heading" markdown="1">
 
-- **People living with ALS, caregivers and advocates** who want to use the maps, understand what a map can and cannot show, or bring a map to a meeting with a legislator.
-- **Clinic teams and care organizations** who want to see where care exists and where people travel far to reach it.
-- **Researchers** in ALS and other neurodegenerative diseases who want to add geography to a study and need methods and proposal language.
-- **Data scientists and informaticians** who need the standards for location and environmental context.
-- **Funders** who want to understand what geographic analysis adds to a portfolio.
+## Resource directory
 
-Developed by Danielle Boyce, a member of the board at GeoALS. [About GIS Commons](about/index.md).
+[View all resources](resources/index.md){ .gc-text-link }
 
-## Learn about GeoALS
+</div>
+<div class="gc-categories" markdown="1">
 
-GeoALS, its history and its people are described on the [GeoALS website](https://www.geoals.org/).
+[:material-account-group-outline: People & teams](resources/index.md?kind=People){ .gc-people }
+[:material-domain: Programs & organizations](resources/index.md?kind=Programs){ .gc-programs }
+[:material-database-outline: Data sets](resources/index.md?kind=Data%20sets){ .gc-data }
+[:material-clipboard-text-outline: Question banks](resources/index.md?kind=Questionnaires){ .gc-questions }
+[:material-layers-triple-outline: Tools & standards](resources/index.md?kind=Tools){ .gc-tools }
+[:material-school-outline: Training](resources/index.md?kind=Training){ .gc-training }
 
-## Sources
+</div>
+</section>
 
-- [GeoALS](https://www.geoals.org/) and [GeoALS, Our work](https://www.geoals.org/our-work)
-- [ALS Geospatial Hub](https://als-geospatial-hub-nonprofit.hub.arcgis.com/)
+<section class="gc-guides" markdown="1">
+
+## From maps to research
+
+<div class="gc-paths" markdown="1">
+<div markdown="1">
+
+### [What can a map tell us?](start/field.md)
+
+Compare access to clinics, patterns of enrollment and possible environmental exposures. Each question calls for different data.
+
+[Explore maps and stories](maps/tools.md)
+
+</div>
+<div markdown="1">
+
+### [Where did people live and work?](resources/questions.md)
+
+Start with a set of questions about homes, jobs and water sources. Learn how to reconcile the answers with electronic health records.
+
+[Plan a linkage study](environment/linkage.md)
+
+</div>
+<div markdown="1">
+
+### [What changes after a move?](training/linkage.md)
+
+Use a synthetic residential history to see how missing addresses change an air pollution estimate. Try the exercise in a browser or spreadsheet.
+
+[Open the training lab](training/linkage.md)
+
+</div>
+</div>
+</section>
+</div>
