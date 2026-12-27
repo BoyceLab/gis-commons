@@ -1,38 +1,35 @@
 # Request checklist
 
-Use this checklist to prepare a partnership discussion and agree on the materials needed for a specific application.
+Use this list to prepare a discussion with [partner]. Keep the first exchange brief and free of personal health or location details.
 
-## What GeoALS would need from an applicant
+## Prepare the project summary {#what-geoals-would-need-from-an-applicant}
 
-- [ ] Funder, opportunity name and link
-- [ ] Submission deadline and your internal deadline for partner materials
-- [ ] A one-page summary or draft aims
-- [ ] The role you have in mind for GeoALS (see [Ways to include GeoALS](index.md#ways-to-include-geoals))
-- [ ] The data involved: source, whether it includes addresses, where it is held, and who may access it
-- [ ] Budget ceiling and the funder's indirect cost policy
-- [ ] The documents the funder requires from partners, with any templates
-- [ ] Your grants office contact for subaward paperwork
-- [ ] For training: topic, audience, group size, current skills, desired output, format, accessibility needs and software access
+- **Purpose.** Identify the research question, intended audience and decision the results could inform.
+- **Timeline.** Note the funding opportunity, submission date and internal deadlines.
+- **Work.** Describe the [proposed role](index.md#ways-to-include-geoals), first output, reviewer and completion criteria.
+- **Data.** List sources, time periods, geographic detail, missing fields and the people responsible for access.
+- **Costs.** Record the available budget, expected effort and funding restrictions.
+- **Training.** If relevant, identify learners, accessibility needs, software access and the skill to assess.
 
 ## Partner materials to request
 
-| Arrangement | Materials |
+| Proposed activity | Materials to discuss |
 |---|---|
-| Subaward | Scope of work, budget and justification, letter of commitment, personnel summaries in the funder's format, facilities and resources text, organizational documents |
-| Consultant | Consultant letter with role and rate, summary of qualifications |
-| Fee-for-service | Quote with deliverables and schedule |
-| Letter of support | Signed letter |
-| Expert-led training | Learning objectives, instructor scope, agenda, required software access, deliverables, follow-up plan and budget |
+| Research collaboration | Scope, staffing, budget, methods and data responsibilities |
+| Consulting | Relevant experience, tasks, time estimate and rate |
+| Map production | File formats, accessibility requirements, revisions and schedule |
+| Community review | Review questions, time, compensation and feedback process |
+| Workshop | Learning objective, practice material and assessment |
 
-Request any required organizational documents directly from the partner through an appropriate private channel.
+Use [budget and letter outlines](budget.md) to identify any additional documents the funding opportunity calls for.
 
 ## After an award
 
-- Agreement between the lead institution and GeoALS
-- Listing of GeoALS personnel as approved study personnel with the institutional review board (IRB), where they will access study information
-- Data use agreement, if data move between organizations
-- A kickoff meeting to confirm deliverables, schedule and the review process for public products
+1. Check agreements, responsibilities and data access conditions before work begins.
+2. Run a small test with synthetic records and record any differences in how the team interprets dates, locations or missing values.
+3. Assign responsibility for data quality, disclosure review, updates and archiving.
+4. Set a date to review the first output and record any changes to the scope.
 
 ## Learn more
 
-For information about GeoALS, visit [geoals.org](https://www.geoals.org/).
+See [project roles](../work/services.md) for sample assignments and [location privacy](../governance/privacy.md) for questions to address before data linkage.
