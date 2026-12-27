@@ -1,12 +1,14 @@
 # Suggest a resource or correction
 
-To suggest a map, StoryMap, training resource, research reference or correction, email [Danielle Boyce](mailto:danielle@boycedatascience.com).
+Send a [resource suggestion to Danielle Boyce](mailto:danielle@boycedatascience.com?subject=GIS%20Commons%20resource%20suggestion). Suggestions are welcome from any region, discipline or organization, including community groups and teams working outside the United States.
 
-Include:
+Please include the name, a public source link and one sentence on what someone can find there. For a correction, include the page and the text you would change.
 
-- The page title or link
-- What you suggest adding or changing
-- A link to the original source, with its publication or update date when available
-- A short explanation of how the resource helps the ALS or mapping community
+- For **people or groups**, link to a public project, publication or institutional profile.
+- For **data sets**, identify geography, coverage years, the data dictionary and any application process you know of.
+- For **question banks**, distinguish the full instrument from a description and link to any reuse terms.
+- For **tools and training**, mention required software, languages or accounts.
 
-Please leave out participant information, home addresses and confidential study material. Contributions are reviewed for relevance, clarity and source support before they are added.
+Leave out private contact lists, medical information, home addresses and confidential project details. GIS Commons cannot grant access to a study or speak for an organization.
+
+[Return to the directory](../resources/index.md)

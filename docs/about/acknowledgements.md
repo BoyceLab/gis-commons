@@ -1,6 +1,12 @@
 # Acknowledgements and sources
 
-GIS Commons was developed by Danielle Boyce, a member of the board at GeoALS. The sources below inform the site; linked maps, videos and stories retain their original authorship and credits.
+Each [directory entry](../resources/index.md) links to its own evidence. The resources below provide additional background. See [About GIS Commons](index.md) for Danielle Boyce’s affiliations, selection criteria and the independence statement.
+
+## Research and data sources
+
+- [Research teams and publications](../resources/index.md?kind=People) and [programs and organizations](../resources/index.md?kind=Programs)
+- [Data providers](../resources/index.md?kind=Data%20sets) and [published questionnaires](../resources/index.md?kind=Questionnaires)
+- [Training materials](../resources/index.md?kind=Training) and [mapping tools and standards](../resources/index.md?kind=Tools)
 
 ## GeoALS
 
@@ -13,6 +19,7 @@ GeoALS and its tools
 - [GeoALS](https://www.geoals.org/), [Our work](https://www.geoals.org/our-work), [Blog](https://www.geoals.org/blog)
 - [ALS Geospatial Hub](https://als-geospatial-hub-nonprofit.hub.arcgis.com/)
 - [ALS Geospatial Hub YouTube channel](https://www.youtube.com/@alsgeospatialhub5222)
+- [The places we carry, ALS, MND and environmental exposures](https://storymaps.arcgis.com/stories/731d6a18d2f24da78ba1ccb89a678597)
 - [Patterns of Care in the U.S. story map](https://storymaps.arcgis.com/stories/489d8da2358940818d3019b09e777155)
 - [WHO GIS Centre for Health webinar page](https://experience.arcgis.com/experience/852498d9cb89483ca3b8b45682c2623e)
 
