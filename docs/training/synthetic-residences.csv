@@ -1,0 +1,3 @@
+participant_id,area_id,start_inclusive,end_exclusive
+SYNTHETIC_01,A,2023-01-01,2024-07-01
+SYNTHETIC_01,B,2024-07-01,2025-01-01
