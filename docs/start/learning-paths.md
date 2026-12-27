@@ -1,8 +1,10 @@
 # Learning paths by role
 
-Each path lists resources in the order a newcomer would use them. Nearly all are free. Esri courses are described further on [ArcGIS tools and training](../esri/tools.md).
+Choose a path or [browse all training resources](../resources/index.md?kind=Training). Check each provider’s account and software requirements.
 
-<p><a href="#advocates-and-people-living-with-als">Advocates</a> · <a href="#clinic-teams-and-care-organizations">Clinic teams</a> · <a href="#researchers-new-to-mapping">Researchers</a> · <a href="#data-scientists-and-informaticians">Data scientists</a> · <a href="#open-source-tools">Open source tools</a></p>
+**Start with a five-minute exercise.** [What changes when someone moves?](../training/linkage.md) Compare two ways to estimate air pollution, remove a period of address history and explain what changed. The data are synthetic. No software installation is needed.
+
+[GIS basics](gis-basics.md) · [ArcGIS training](../esri/tools.md#training-resources) · [Open source tools](#open-source-tools) · [OHDSI GIS tutorial](https://ohdsi.github.io/GIS/tutorial-exercise-3.html)
 
 ## Advocates and people living with ALS
 
@@ -10,7 +12,7 @@ The goal is to use existing maps with confidence and to bring one to a conversat
 
 - Watch the [ALS Geospatial Hub Webinar](../maps/videos.md#v-7jOmK_Df6so) for an overview of the maps for care and for advocacy.
 - Use the [Glen Rouse ALS Legislative Viewer](../maps/tools.md#glen-rouse-als-legislative-viewer) to look up your legislators, then watch the [Legislative Viewer 2.0 walk-through](../maps/videos.md#v-nBxY4QUmHhY).
-- Review your clinic with the [ALS Clinic Advisor survey](../maps/tools.md#als-clinic-advisor), which is designed to work with eye-gaze devices.
+- Compare [clinic directories](../maps/tools.md) and check which services you would need to confirm before a visit.
 - Read [Reading a map critically](gis-basics.md#reading-a-map-critically).
 - Explore the [ALS StoryMaps examples](../maps/storymaps.md), then use [Esri's StoryMaps overview and training resources](../esri/tools.md#learn-arcgis-storymaps) to plan and build a story of your own.
 
@@ -28,9 +30,10 @@ The goal is to understand a clinic's catchment and how it compares with need.
 The goal is to design a study with a geographic component and to know what to ask a GIS partner for.
 
 - Read [GIS in plain language](gis-basics.md) and the [glossary](glossary.md).
+- [Plan a linkage between residential histories and health records](../environment/linkage.md).
 - Watch [Mapping the CDC National ALS Registry](../maps/videos.md#v-1vZd74qdI68) as a worked example of registry data placed on a map.
 - Work through Esri's free health tutorials, introduced in the Esri Community post [An ArcGIS tutorial series for developing essential GIS skills for health workflows](https://community.esri.com/discussion/1241346/presenting-health-gis-curriculum).
-- Read [The standards stack](../standards/overview.md) to plan how location will be stored.
+- Read [Location and exposure standards](../standards/overview.md) to plan how location will be stored.
 - Use the [Grant toolkit](../grants/index.md) when the study moves to a proposal.
 
 ## Data scientists and informaticians
@@ -45,11 +48,11 @@ The goal is reproducible spatial analysis and standards-based storage.
 
 ## Training for your team
 
-GeoALS experts can tailor a workshop, short course or mentoring session to your group's goals. Topics include StoryMaps, GIS fundamentals, web maps and dashboards, environmental linkage, data standards and location privacy. See [Training with GeoALS](../grants/training.md) for the training menu and an example project.
+For a small group, assign one person to review the [question bank](../resources/questions.md), another to inspect the [source data](../environment/data-sources.md) and another to check [privacy risks](../governance/privacy.md). Compare which fields each would retain. See the [workshop outline](../grants/training.md) for a longer session.
 
 ## Open source tools
 
-GeoALS builds on ArcGIS. Partners who work in open source tools can exchange data with us through open formats.
+Select software that fits the team’s experience and data permissions. Use only public or synthetic addresses for online practice.
 
 | Tool | Use | Link |
 |---|---|---|
