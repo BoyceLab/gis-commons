@@ -21,3 +21,13 @@ window.addEventListener('hashchange',openTarget);
 window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.dataset.wasOpen=d.open;d.open=true;});});
 window.addEventListener('afterprint',function(){document.querySelectorAll('details').forEach(function(d){if(d.dataset.wasOpen==='false')d.open=false;});});
 if(window.document$){document$.subscribe(geoalsInit);}else{document.addEventListener('DOMContentLoaded',geoalsInit);}
+
+// Make the compact header controls operable from a keyboard.
+document.querySelectorAll('.md-header label[role="button"]').forEach(label => {
+  label.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      label.click();
+    }
+  });
+});
