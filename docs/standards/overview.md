@@ -1,11 +1,12 @@
-# The standards stack
+# Standards for location and exposure data {#the-standards-stack}
 
-A map answers a question once. For geographic findings to be combined across studies, registries and diseases, the underlying data need shared structures and shared vocabularies. This page describes the open standards relevant to recording where a person has lived and the environmental context of those places, what each one covers, and where the known gaps are.
+An address, a reported exposure and a laboratory value describe different things. Keep each source, time period and method visible when moving data between systems.
 
-!!! note "Snapshot"
-    Versions and gap statements reflect a review dated 10 November 2026, prepared for a manuscript in preparation. Check each project's release page before relying on a version-specific statement.
+## Start with OHDSI and OMOP
 
-<p><a href="#layers-of-the-stack">Layers</a> · <a href="#standards-and-what-each-covers">Standards</a> · <a href="#known-gaps">Known gaps</a> · <a href="#geospatial-data-formats-and-identifiers">Geospatial formats and identifiers</a> · <a href="#fair-data-in-practice">FAIR data</a></p>
+1. Check the [OMOP Common Data Model](https://ohdsi.github.io/CommonDataModel/) version and which location fields the site actually populates.
+2. Compare the [GIS schema extensions](https://ohdsi.github.io/GIS/schema-extensions.html) from the [OHDSI GIS working group](https://ohdsi.github.io/GIS/) with the source information. LOCATION_HISTORY and EXTERNAL_EXPOSURE are extensions. Confirm availability before writing a query.
+3. Work through the [OHDSI linkage tutorial](https://ohdsi.github.io/GIS/tutorial-exercise-3.html), then compare it with the [synthetic exercise](../training/linkage.md) and the [EHR linkage guide](../environment/linkage.md).
 
 ## Layers of the stack
 
@@ -41,15 +42,13 @@ A map answers a question once. For geographic findings to be combined across stu
 
 ## Known gaps
 
-The review found that identity of the agent is well served, the exposure event is partly served, and exposure assessment is the least developed layer in every standard examined. In summary:
+- **Route and time.** Check whether a term includes the actual route, medium and duration. Retain additional fields when it does not.
+- **Place and history.** [FHIR R4 Address](https://hl7.org/fhir/R4/datatypes.html#Address) can carry a period, but it may be missing. Confirm that the address represents residence.
+- **Modeled estimates.** Keep the area, layer, source version, spatial method, uncertainty and time coverage with the estimate. Agree how sites will exchange these before pooling.
+- **Exchange.** [Phenopackets v2](https://phenopacket-schema.readthedocs.io/en/latest/phenopacket.html) has no dedicated exposure field. When using Beacon, agree on vocabulary bindings with other implementers.
+- **Vocabulary coverage.** Check the installed vocabulary release and document any local mappings. Unmapped text can be useful for future curation.
 
-- **Route, medium and duration.** Many exposure classes exist without variants for route or medium, and no standard reviewed has a settled way to express cumulative dose or a time window.
-- **Place-based exposure.** Proximity to a site or residence within an area over a period has no agreed construct in the exchange standards.
-- **Provenance of modeled estimates.** A value taken from a satellite product or an air model needs its source, method and spatial relationship recorded, and the core analytic model has no dedicated place for that. The OHDSI GIS extension does, but it is outside the core model, so it is not yet portable across sites without local work.
-- **Exchange.** Phenopackets cannot express an exposure in a structured way. Beacon can, but two implementers may fill its code field differently.
-- **Vocabulary reach.** ECTO is not among the OHDSI vocabularies, so its concepts enter an OMOP analysis only as locally defined ones.
-
-These gaps suggest contributions GeoALS and its partners can make: term requests to ECTO and ENVO, use cases for the OHDSI GIS working group, and proposals to GA4GH for exposure representation. See [Communities to join](communities.md).
+Bring missing terms or proposed examples to the [standards communities](communities.md).
 
 For applications to specific exposures, see [Environmental mapping](../environment/overview.md#connect-the-examples-to-standards). Its six examples distinguish a source location, a modeled environmental estimate, a reported exposure and a laboratory measurement, with [references and workbook provenance](../environment/references.md).
 
@@ -67,7 +66,7 @@ For applications to specific exposures, see [Environmental mapping](../environme
 | EPSG codes | Identifiers for coordinate reference systems | [epsg.org](https://epsg.org/) |
 | Census GEOIDs | Identifiers for states, counties, tracts and block groups | [Census Bureau](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html) |
 
-Hosted ArcGIS feature layers can be exported to GeoJSON, GeoPackage and other open formats, which is how GeoALS exchanges data with partners who work in open source tools.
+Confirm the permitted export formats and license with the owner of a hosted layer before sharing it.
 
 ## FAIR data in practice
 
@@ -79,6 +78,6 @@ For a geographic data set, the FAIR principles translate into concrete habits: a
 - [ECTO repository](https://github.com/EnvironmentOntology/environmental-exposure-ontology)
 - [GA4GH Phenopackets schema](https://github.com/phenopackets/phenopacket-schema) and [Beacon v2](https://github.com/ga4gh-beacon/beacon-v2)
 - [GO FAIR, FAIR principles](https://www.go-fair.org/fair-principles/)
-- Standards review workbook, 10 November 2026, unpublished working document
+- Background standards review workbook, 10 November 2026, unpublished. Check current releases for version-specific details.
 
 [Back to top](#the-standards-stack)
