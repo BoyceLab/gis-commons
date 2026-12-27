@@ -2,7 +2,7 @@
 
 # Video gallery
 
-Every public video on the [ALS Geospatial Hub YouTube channel](https://www.youtube.com/@alsgeospatialhub5222), the channel GeoALS uses for map demonstrations, webinars and advocacy walk-throughs. Each card has a description and links to the maps shown, and selecting a card plays the video on this page. The list was read from the channel on 12 November 2026, and a scheduled workflow in the repository adds new uploads.
+Map demonstrations and webinars from the [ALS Geospatial Hub channel](https://www.youtube.com/@alsgeospatialhub5222). Select a video to play it here or follow its YouTube link. Dates and app screens reflect the time of recording. See the [training directory](../resources/index.md?kind=Training) for other publishers.
 
 <p><a href="#care">Care</a> · <a href="#research">Research</a> · <a href="#advocacy">Advocacy</a> · <a href="#stories">Stories</a> · <a href="#all-uploads">All uploads in one player</a> · <a href="#related-videos-on-other-channels">Related videos on other channels</a></p>
 

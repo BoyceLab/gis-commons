@@ -1,8 +1,16 @@
-# GeoALS maps and apps
+# Public maps for ALS and MND {#geoals-maps-and-apps}
 
-The public tools GeoALS maintains, each with what it does and who uses it. All are built on ArcGIS and hosted through the ALS Geospatial Hub. Clinic totals on this page are snapshots with their dates.
+Choose a map based on what you need to find. Directories differ in coverage, eligibility criteria and update schedules.
 
-<p><a href="#als-clinic-advisor">ALS Clinic Advisor</a> · <a href="#glen-rouse-als-legislative-viewer">Legislative Viewer</a> · <a href="#als-geospatial-hub">ALS Geospatial Hub</a> · <a href="#research-collaborations">Research collaborations</a> · <a href="#stories-and-coverage">Stories and coverage</a></p>
+| I want to… | Where to look |
+|---|---|
+| Find a clinic | [ALS Association Center and Clinic Locator](https://www.als.org/local-support/certified-centers-clinics/locator) or [GeoALS Clinic Advisor](#als-clinic-advisor) |
+| Find a local organization | [International Alliance of ALS/MND Associations](https://www.als-mnd.org/find-als-mnd-association/?mtype=member) |
+| Look for research locations | [ALS TDI Trial Navigator map](https://www.als.net/als-trial-navigator/map/) or [ALL ALS study sites](https://www.all-als.org/studies/) |
+| Prepare for a legislative meeting | [Glen Rouse ALS Legislative Viewer](#glen-rouse-als-legislative-viewer) |
+| Explore geographic data | [ALS Geospatial Hub](#als-geospatial-hub) or [public data sets in the directory](../resources/index.md?kind=Data%20sets&access=Public) |
+
+Confirm current services or study eligibility directly with the team before making travel plans. The sections below explain specific tools maintained by GeoALS.
 
 ## ALS Clinic Advisor
 
@@ -15,7 +23,7 @@ A set of connected apps for finding and reviewing ALS and motor neuron disease (
 | Ed Mytych Advisor Survey | An eye-gaze friendly questionnaire for reviewing a clinic | [Take the survey](https://survey123.arcgis.com/share/566edb7574f645c2bc1785577af562af?portalUrl=https://geoals.maps.arcgis.com) |
 | Add a clinic | Submit a clinic that is missing from the map | [Add a clinic](https://survey123.arcgis.com/share/e3ef3a9fe31a453895f265c6dc11c564) |
 
-The clinic database is assembled with the ALS Association, the Veterans Administration, the Muscular Dystrophy Association, the International Alliance of ALS/MND Associations and the World Health Organization. The GeoALS blog reported 481 clinics mapped worldwide as of February 2026. Reviews appear in the dashboard shortly after submission, so clinics and care organizations can see strengths and areas for improvement as the community reports them.
+When reading reviews, check how many people responded and when. A missing referral might reflect availability, eligibility or a preference. Ask which services were offered and which were wanted before drawing conclusions about a clinic.
 
 Videos: [GeoALS Clinic Locator 2.0](videos.md#v-DL0oNOEs6iI), [Global ALS / MND Clinic Locator](videos.md#v-26VlhCwsvBc).
 
@@ -23,7 +31,7 @@ Videos: [GeoALS Clinic Locator 2.0](videos.md#v-DL0oNOEs6iI), [Global ALS / MND 
 
 [Open the Legislative Viewer](https://experience.arcgis.com/experience/432276c3289a4839be09c409b817ebd2)
 
-For every member of Congress, the viewer shows support for ALS legislation and ALS Caucus membership, beside facts about the ALS community in that state or district. Advocates use it to prepare for meetings and to ask legislators to cosponsor bills or join the caucus.
+Use the district or state view to prepare questions about ALS legislation and caucus participation. Before a meeting, check the Congress, bill number and latest cosponsors on [Congress.gov](https://www.congress.gov/). Older videos may show earlier sessions.
 
 Videos: [Legislative Viewer 2.0](videos.md#v-nBxY4QUmHhY), [Reauthorization Act for ALS Map](videos.md#v-Cqv6NQdl94E).
 
@@ -31,7 +39,7 @@ Videos: [Legislative Viewer 2.0](videos.md#v-nBxY4QUmHhY), [Reauthorization Act 
 
 [Open the Hub](https://als-geospatial-hub-nonprofit.hub.arcgis.com/)
 
-The Hub, launched in 2022, is the foundation of GeoALS's work. It gathers authoritative data from federal agencies, research institutions and nonprofit organizations by geography, and it hosts the maps, apps and story maps built from that data.
+Browse GeoALS maps, stories and contributor profiles. Check the publisher, geographic coverage and update date on each layer.
 
 - [Map gallery](https://als-geospatial-hub-nonprofit.hub.arcgis.com/pages/the-maps)
 - [Story gallery](https://als-geospatial-hub-nonprofit.hub.arcgis.com/pages/the-stories)
@@ -41,13 +49,9 @@ Videos: [ALS Geospatial Hub Webinar](videos.md#v-7jOmK_Df6so), [WHO Knowledge Se
 
 ## Research collaborations
 
-GeoALS provides maps and analysis to research partners. Collaborations described on the GeoALS site include:
+[GeoALS describes projects](https://www.geoals.org/our-work) on place history with the CDC National ALS Registry and the ALS Therapy Development Institute’s ALS Research Collaborative, and on service needs with Team Gleason. The [National ALS Registry presentation](videos.md#v-1vZd74qdI68) illustrates one use of registry geography.
 
-- **CDC National ALS Registry:** studying the place history of people enrolled in the Registry, presented at the Registry's 2023 annual meeting, and work to increase the Registry's enrollment and diversity. See [Mapping the CDC National ALS Registry](videos.md#v-1vZd74qdI68).
-- **ALS Therapy Development Institute (ALS TDI):** studying the place history of participants in the ALS Research Collaborative (ARC) study. ALS TDI also used Esri developer tools, introduced by Pat Dolan, to build the map in its ALS Trial Navigator.
-- **Team Gleason Foundation:** identifying communities that most need the foundation's services.
-
-Researchers who would like to work with GeoALS can start with the [Grant toolkit](../grants/index.md).
+Find [other research teams](../resources/index.md?kind=People) and [study programs](../resources/index.md?kind=Programs) by topic and region. For a new collaboration, start with a [project brief](../work/index.md).
 
 ## Stories and coverage
 
