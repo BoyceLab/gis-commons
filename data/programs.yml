@@ -1,0 +1,135 @@
+- title: National ALS Registry risk factor surveys (CDC/ATSDR)
+  kind: Data sets
+  topics: [Place history, Exposure, Registries]
+  scope: United States
+  access: Application
+  url: https://www.cdc.gov/als/hcp/aboutalsregistryresearchapplicationinfo/episurveydatarequest.html
+  evidence_url: https://www.cdc.gov/als/join/index.html
+  note: Researchers can request lifetime residential and occupational histories, military history, residential pesticide use and hobbies involving toxicants. The Registry may withhold details that could identify participants.
+
+- title: National ALS Biorepository (CDC/ATSDR)
+  kind: Programs
+  topics: [Exposure, Place history, Registries]
+  scope: United States
+  access: Application
+  url: https://www.atsdr.cdc.gov/als/hcp/aboutalsregistryresearchapplicationinfo/national-als-biorepository-researchers.html
+  note: Researchers can request biospecimens paired with residential, occupational or military histories from the National ALS Registry. Matching depends on available samples and completed surveys.
+
+- title: National ALS Disease Estimates (CDC/ATSDR)
+  kind: Data sets
+  topics: [Mapping, Registries]
+  scope: United States
+  access: Public
+  url: https://www.cdc.gov/als/php/als-disease-estimates/
+  note: Find published national and state estimates of ALS incidence and prevalence. Check each report’s years, denominator and estimation method before mapping comparisons. The reports summarize populations.
+
+- title: State-Metro ALS Surveillance (CDC/ATSDR)
+  kind: Programs
+  topics: [Mapping, Registries]
+  scope: United States
+  access: Public
+  url: https://www.cdc.gov/als/abouttheregistrymain/state-metro-als-surveillance.html
+  note: Explore historical surveillance summaries for selected states and metropolitan areas. Compare how each team identified cases and which years it covered before interpreting local differences.
+
+- title: Massachusetts ALS Registry
+  kind: Programs
+  topics: [Registries, Mapping, Exposure]
+  scope: Massachusetts, United States
+  access: Public
+  url: https://www.mass.gov/info-details/als-surveillance-data-and-research-updates
+  note: Review statewide reporting methods and a study of area-level environmental factors in southeastern Massachusetts. The public reports summarize findings and protect individual records.
+
+- title: ALS Research Collaborative (ARC) Data Commons, ALS TDI
+  kind: Data sets
+  topics: [Place history, Exposure, Registries]
+  scope: Global
+  access: Application
+  url: https://www.als.net/arc/data-commons/
+  evidence_url: https://www.als.net/news/arc-faq/
+  note: ARC surveys cover geography, occupation and lifestyle alongside longitudinal ALS measures. Request access from the ALS Therapy Development Institute and confirm which geographic details and dates researchers can use.
+
+- title: Target ALS Data Engine, Global Natural History Study
+  kind: Data sets
+  topics: [Exposure, Standards]
+  scope: Global
+  access: Application
+  url: https://targetals.org/research/target-als-data-engine/
+  evidence_url: https://targetals.org/news/science-on-target-q4-2026-newsletter/
+  note: Target ALS documents environmental exposure questionnaire responses in this collection. Researchers apply and accept a data use agreement. Check which participants completed the questionnaire before linking responses to clinical visits.
+
+- title: Target ALS Community-Based Pop-Up Clinics
+  kind: Programs
+  topics: [Exposure, Care access]
+  scope: United States
+  access: Varies
+  url: https://targetals.org/news/the-als-global-research-initiative-pioneering-als-research-across-the-globe/
+  evidence_url: https://targetals.org/research/target-als-data-engine/
+  note: Participants provide one blood sample and complete an environmental questionnaire at community events. Confirm which questionnaire fields the Data Engine releases for this collection.
+
+- title: ALL ALS Clinical Research Consortium
+  kind: Programs
+  topics: [Registries, Mapping]
+  scope: United States
+  access: Application
+  url: https://www.all-als.org/for-researchers/
+  evidence_url: https://www.all-als.org/studies/
+  note: ALL ALS lists research sites and describes clinical data and biospecimens for ASSESS and PREVENT. Request data through the ALS Knowledge Portal. The study overview does not specify residential history or exposure fields.
+
+- title: Answer ALS Neuromine Data Portal
+  kind: Data sets
+  topics: [Standards, Registries]
+  scope: Global
+  access: Application
+  url: https://dataportal.answerals.org/datasets
+  evidence_url: https://www.answerals.org/answer-als-completes-release-of-full-dataset-and-integrates-als-tdi-arc-study-data-into-neuromine/
+  note: Apply to explore harmonized clinical and molecular data from Answer ALS and ARC. Check each study’s geographic fields and account for overlapping ARC participants when combining sources.
+
+- title: Champion Insights
+  kind: Programs
+  topics: [Exposure]
+  scope: United States and Ontario, Canada
+  access: Registration
+  url: https://www.championinsights.org/faq
+  evidence_url: https://champion.als.net/
+  note: The study asks about training, competition and occupational exposures among athletes, military personnel and first responders with ALS. Enrollment requires screening. Researchers should confirm which data have been released.
+
+- title: Genetic Epidemiology of ALS in Veterans (GENEVA), U.S. Department of Veterans Affairs
+  kind: Programs
+  topics: [Exposure, Registries]
+  scope: United States
+  access: Contact
+  url: https://www.vacsp.research.va.gov/CSPEC/Studies/INVESTD-R/CSP-500-A-Registry-ALS.asp
+  note: The GENEVA case-control study used telephone interviews about deployments, jobs, pesticides and possible lead exposure. See study CSP 500-B on the registry page and contact the study team about reuse.
+
+- title: Exposure and Phenotyping Study Examining ALS (EXPOSE-ALS), University of Michigan
+  kind: Programs
+  topics: [Exposure]
+  scope: United States
+  access: Contact
+  url: https://medresearch.umich.edu/labs-departments/clinical-studies/expose-als
+  note: The study examines home and workplace exposures in relation to ALS, Parkinson’s disease and dementias using repeated questionnaires. Contact the team about research use. Shared records exclude identifying information such as addresses.
+
+- title: ALS Association risk factor research and prevention grants
+  kind: Programs
+  topics: [Exposure, Registries]
+  scope: United States
+  access: Public
+  url: https://www.als.org/research/our-awards-and-programs/impact-our-funding/als-research-topics/biomarkers/als-risk-factors
+  evidence_url: https://www.als.org/research/research-we-fund/our-awards-and-programs/prevention-grants
+  note: Review environmental and occupational research topics, the Association’s role in promoting the National ALS Registry and its prevention grants. Researchers request individual survey records directly from the Registry.
+
+- title: ALS Association Center and Clinic Locator
+  kind: Tools
+  topics: [Care access, Mapping]
+  scope: United States
+  access: Public
+  url: https://www.als.org/local-support/certified-centers-clinics/locator
+  note: Search by city or ZIP code and filter by distance, designation and services. Contact clinics to confirm available services. A search radius alone cannot establish travel time or appointment availability.
+
+- title: ALS Trial Navigator map, ALS TDI
+  kind: Tools
+  topics: [Mapping, Care access]
+  scope: Global
+  access: Public
+  url: https://www.als.net/als-trial-navigator/map/
+  note: Explore clinical trial locations worldwide. Confirm recruitment and eligibility with individual sites. Viewing the map is public, while saving bookmarks and notes requires an account.

@@ -1,0 +1,98 @@
+- title: National ALS Registry survey questions (ATSDR, Appendix E)
+  kind: Questionnaires
+  topics: [Place history, Exposure, Registries]
+  scope: United States
+  access: Public
+  url: https://www.reginfo.gov/public/do/PRAViewIC?icID=257948&ref_nbr=202605-0923-001
+  evidence_url: https://www.atsdr.cdc.gov/als/hcp/aboutalsregistryresearchapplicationinfo/episurveydatarequest.html
+  note: Open the Appendix E Word file for the 2026 survey wording, including residence history in section 5.4 and pesticide questions. Researchers must apply separately for participant data.
+
+- title: University of Michigan ALS residential exposure survey
+  kind: Questionnaires
+  topics: [Place history, Exposure]
+  scope: United States
+  access: Public
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11269018/
+  note: See the methods and Supplemental Table 1 for a survey covering four homes. The researchers selected the birth home, current home and two others by duration. Short stays may be missed.
+
+- title: ALS Quest international risk factor questionnaire
+  kind: Questionnaires
+  topics: [Exposure]
+  scope: Global
+  access: Public
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4705359/
+  note: The 2015 study describes online questions about work, pesticides and chemicals. Multimedia Appendix 1 contains the earlier Australian paper questionnaire. The online version changed some items.
+
+- title: PhenX Toolkit Residential History (060301)
+  kind: Questionnaires
+  topics: [Place history, Exposure, Standards]
+  scope: United States
+  access: Public
+  url: https://www.phenxtoolkit.org/protocols/view/60301
+  note: Read the interview questions for residences occupied for at least three months. Prompts cover dates, water supply and nearby farms. Interviewers can ask for landmarks when someone cannot recall a full address.
+
+- title: PhenX Toolkit Occupation/Occupational History (060501)
+  kind: Questionnaires
+  topics: [Exposure, Place history, Standards]
+  scope: United States
+  access: Public
+  url: https://www.phenxtoolkit.org/protocols/view/60501
+  note: Compare public questions about current and longest jobs with a longer work history. The longer version asks about company addresses, dates, tasks and materials. Confirm where the work actually took place.
+
+- title: ATSDR Exposure History Form
+  kind: Questionnaires
+  topics: [Exposure]
+  scope: United States
+  access: Public
+  url: https://www.atsdr.cdc.gov/environmental-medicine/media/pdfs/CSEMExposHist-26-29.pdf
+  note: This printable clinical form asks about work, household contacts and home conditions. Read the actual questions about possible routes of contact, such as bringing work clothes home for washing.
+
+- title: NIEHS Sister Study residential history interview (Section RS)
+  kind: Questionnaires
+  topics: [Place history, Exposure]
+  scope: United States
+  access: Public
+  url: https://sisterstudy.niehs.nih.gov/english/images/docs/Sec%20RS_Residential_v2.08_acc.pdf
+  evidence_url: https://sisterstudy.niehs.nih.gov/english/enroll-data.htm
+  note: This baseline interview PDF gives the questions and interviewer instructions for selected homes. Look for prompts on second residences, traffic and how to handle rural mailing addresses.
+
+- title: Health and Retirement Study Life History Mail Survey (Fall 2017)
+  kind: Questionnaires
+  topics: [Place history]
+  scope: United States
+  access: Public
+  url: https://hrsdata.isr.umich.edu/sites/default/files/documentation/questionnaires/HRSLifeHistorySurvey2017_Fall.pdf#page=6
+  evidence_url: https://hrs.isr.umich.edu/data-products/restricted-data/available-products/15987
+  note: Question 5 in this public PDF asks for approximate start years for stays of at least one year. The form omits end years. Access to detailed residential records is restricted.
+
+- title: PPMI Online Parkinson’s study, Pesticide Use at Work (2023)
+  kind: Questionnaires
+  topics: [Exposure]
+  scope: United States
+  access: Public
+  url: https://www.ppmi-info.org/sites/default/files/docs/v6.0_IMPLEMENTED_PPMI%20Online%20PROs_14Apr2023.pdf#page=69
+  note: Section 29 of the public questionnaire PDF groups work by age period. Questions cover years of pesticide use, product types and protective equipment. Skip instructions show which follow-up items apply.
+
+- title: Agricultural Health Study questionnaires
+  kind: Questionnaires
+  topics: [Exposure]
+  scope: United States
+  access: Public
+  url: https://aghealth.nih.gov/collaboration/questionnaires.html
+  note: The study posts questionnaire PDFs for pesticide applicators and spouses in Iowa and North Carolina. Compare pesticide questions by study phase and respondent before combining responses across years.
+
+- title: NIEHS Disaster Research Response (DR2) Resources Portal
+  kind: Questionnaires
+  topics: [Exposure]
+  scope: Global
+  access: Varies
+  url: https://portal.niehs.nih.gov/dr2/
+  note: Filter by survey, event, language or exposure agent to find instruments for chemical releases and other emergencies. Some tools are public. Others require permission. Check the access terms for each record.
+
+- title: UK Biobank occupational history questionnaire (OSCAR)
+  kind: Questionnaires
+  topics: [Exposure, Standards]
+  scope: United Kingdom
+  access: Public
+  url: https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/OccupHealthOSCAR.pdf
+  note: The methods PDF includes example screens for recording lifetime jobs, dates and shifts. See how participants choose a standardized occupation and review their timeline. Job codes alone cannot establish chemical contact.
