@@ -1,8 +1,11 @@
 ---
 name: Suggest a resource
-about: A training resource, tool, standard or video that belongs on the site
+about: Propose a team, program, data set, questionnaire, tool or training resource
 labels: content
 ---
-- Title and link:
-- Which section it belongs in:
-- What a reader would use it for:
+Please provide public information only. Leave out addresses, health information and private contact details.
+
+- Resource title and public source link
+- Region, topic and coverage years, if applicable
+- What readers can access and whether they need to register or apply
+- Relevant fields or measures documented by the source

@@ -1,63 +1,37 @@
-# Grant starter ideas
+# Project ideas {#grant-starter-ideas}
 
-Project ideas with a geographic component, grouped by the kind of funder they suit. Each lists the role GeoALS would play. They are starting points to adapt to a funder's priorities. Confirm interest, capacity and scope with GeoALS before including a role in a proposal.
-
-<p><a href="#access-to-care">Access to care</a> · <a href="#research-recruitment-and-registries">Recruitment and registries</a> · <a href="#environmental-context">Environmental context</a> · <a href="#data-standards-and-infrastructure">Standards and infrastructure</a> · <a href="#advocacy-and-policy">Advocacy and policy</a> · <a href="#training-and-capacity">Training</a> · <a href="#other-neurodegenerative-diseases">Other diseases</a></p>
+Choose one question and a small feasibility test before planning a larger study. Each example pairs a possible result with a check on how to interpret it.
 
 ## Access to care
 
-| Idea | GeoALS role | Suits |
-|---|---|---|
-| Measure travel time to multidisciplinary clinics and identify communities far from care | Drive-time analysis, maps, public dashboard | Foundations focused on care; health services research programs |
-| Pair clinic review data with location to study variation in services offered | Clinic Advisor data, analysis support | Quality improvement funders |
-| Plan satellite or telehealth-supported clinic sites using population and travel data | Site suitability analysis | Health systems, state programs |
-| Map durable medical equipment loan closets, support groups and respite services against need | Data collection through survey apps, mapping | Community foundations |
+**Which communities could benefit from a satellite ALS clinic?** Compare estimated travel times to existing clinics with a scenario that adds one location. Check hours, eligibility, transport options and wheelchair access. Report how many areas change travel-time categories.
+
+A related project could map equipment loan programs and verify which locations provide delivery or home setup.
 
 ## Research recruitment and registries
 
-| Idea | GeoALS role | Suits |
-|---|---|---|
-| Compare where study participants live with where people with the disease are expected to live, to guide outreach | Recruitment pattern analysis, as done with partner studies | Any study with a recruitment aim |
-| Add a geographic module to a patient registry: address history capture, geocoding plan, derived variables | Design, tooling, governance guidance | Registry funders |
-| Map trial site locations against the eligible population | Site access analysis | Trial networks, industry sponsors |
+**Where does enrollment differ from the population a registry aims to reach?** Compare the regional distribution of participants with a reference population using the same case definition and calendar years. Keep unknown locations visible. Consider differences in diagnosis, referral and outreach before interpreting low enrollment.
+
+For a trial, distinguish recruiting sites from all listed sites. Check the eligibility criteria before estimating the population within reach.
 
 ## Environmental context
 
-| Idea | GeoALS role | Suits |
-|---|---|---|
-| Link residential history in an existing cohort to open environmental data sets | Linkage design and execution, documentation | Research programs on gene and environment interaction |
-| Build a reusable, documented linkage pipeline that other cohorts can run | Pipeline development, open publication | Infrastructure and data science funders |
-| Engage community members in describing places and concerns they want studied | Engagement, participatory mapping | Community-engaged research programs |
+**How much time before symptom onset can a study describe?** Match residential periods to years covered by an air quality data set. Report matched, unmatched and uncertain months. Repeat the calculation using diagnosis as the reference date to see how much coverage changes.
+
+Use the [exposure examples](../environment/examples.md) to choose an indicator and explain what it measures.
 
 ## Data standards and infrastructure
 
-| Idea | GeoALS role | Suits |
-|---|---|---|
-| Represent location history and environmental context in a common data model, with a published implementation guide | Informatics lead or consultant | Informatics and data standards programs |
-| Contribute term requests and use cases to open ontologies and working groups | Curation and community liaison | Open science funders |
-| Publish GeoALS clinic and resource layers with full metadata, identifiers and licenses | Data stewardship | Open data and infrastructure funders |
+**Could a second registry repeat the linkage?** Give two analysts the same synthetic address history, data dictionary and annual environmental layer. Compare their handling of overlapping dates, moves and boundary changes. Document each disagreement and revise the instructions.
 
 ## Advocacy and policy
 
-| Idea | GeoALS role | Suits |
-|---|---|---|
-| Extend the Legislative Viewer to state legislatures | App development, data maintenance | Advocacy funders |
-| Produce district fact sheets from Hub data for advocacy days | Automated map and fact sheet production | Advocacy organizations |
+**What can a district fact sheet say about access to care?** Map clinics using the boundaries for [year]. Include nearby services across district lines. Identify the source and date for each measure and explain any difference between clinic location and catchment area.
 
 ## Training and capacity
 
-| Idea | GeoALS role | Suits |
-|---|---|---|
-| Expert-led training tailored to a research team, clinic or community organization | Needs assessment, curriculum, instruction, exercises and follow-up | Capacity-building funders; training components of research grants |
-| A StoryMaps workshop that helps a partner explain care access, community resources or study findings | Story planning, hands-on instruction, accessibility and source review, feedback on a draft | Community engagement, education and dissemination funders |
-| A short course on GIS for patient advocacy organizations, built on this site | Curriculum, instruction | Capacity-building funders |
-| Fellowships or internships placing GIS students with the Mappers | Mentorship, project supply | Education and workforce programs |
-| Accessible mapping: methods and tools for map makers who use eye-gaze and other assistive technology | Lived expertise, tool testing | Disability and assistive technology funders |
-
-See [Training with GeoALS](training.md) for a topic menu, formats and an example StoryMaps workshop scope.
+**Can readers answer a question using a map and its text alternative?** Test both versions with keyboard and assistive technology users. Record whether each reader can identify the place, year and main limitation. Adapt the [workshop plan](training.md) to address common errors.
 
 ## Other neurodegenerative diseases
 
-The clinic locator, clinic review and legislative mapping models can be adapted for another disease community. A partner organization would bring its clinic lists, community and priorities, and GeoALS its platform and method.
-
-[Back to top](#grant-starter-ideas)
+For a dementia study, distinguish a person’s home, a caregiver’s address and a residential care facility. For a Parkinson’s disease study, specify which services qualify as movement disorder care. Revisit the population, time window and service definition with [partner] for each condition.

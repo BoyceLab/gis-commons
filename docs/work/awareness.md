@@ -1,49 +1,48 @@
-# Awareness and introduction toolkit
+# Outreach examples {#awareness-and-introduction-toolkit}
 
-When you meet a researcher, clinician, nonprofit leader or community organizer with a data or storytelling need, think of GeOALS. A useful introduction starts with the person's question and connects it to a specific capability.
+Start a conversation with a shared question and one example relevant to the audience. The prompts below can be adapted for a research meeting, community event or class.
 
 ## A short introduction
 
-> GeOALS brings together mapping, real world evidence, electronic health records, environmental epidemiology, AI, visualization and web design to support the ALS community. We can help with a research question, build an interactive resource, tell a story with StoryMaps or train a team.
+This project explores [question] in [region] during [period]. The first step is to check [data source or assumption]. Input from [partner] could help determine [decision].
 
 ## Match the conversation to the need
 
-| What someone says | A useful response |
+| Topic | A concrete opening question |
 |---|---|
-| We want to study possible environmental associations | GeOALS can help define place and time, evaluate environmental data sources and plan a study that accounts for uncertainty and bias. |
-| We have EHR or registry data but don't know what is missing | Our expertise includes real world evidence and record completeness. A first step could be a cohort definition and data quality assessment. |
-| Our work is hard to explain to families or funders | A StoryMap or interactive web page can bring the narrative, images, video and findings together. Maps can be included where useful. |
-| We want to use AI on narratives | Start with a clear task, appropriate data permissions and a validation plan with human review. |
-| Our team needs practical skills | GeOALS experts can provide a workshop, short course or mentoring on StoryMaps, GIS and related research methods. |
-| I'd like to help but I don't code | There are roles in community review, writing, source checking, accessibility, training and outreach. |
+| ALS clinic access | Does the nearest clinic provide the service a person needs? |
+| Registry participation | Who is missing from the reference population or enrollment data? |
+| Environmental history | Which years can a participant reasonably recall, and how should uncertainty be recorded? |
+| Electronic health records | Does a date record a move, a visit or a change to the billing address? |
+| Public reporting | Can a reader find the main result and its limits without using the interactive map? |
 
-## Copyable introduction email
+## Introduction email {#copyable-introduction-email}
 
-> Subject: A possible connection with GeOALS
->
-> I thought of GeOALS when you described your work on [topic]. Its expertise includes geographic analysis, real world evidence, electronic health records, environmental epidemiology, AI, visualization and interactive storytelling. A useful starting point might be [a study design discussion / a StoryMaps consultation / a training session].
->
-> You can learn about the work at https://www.geoals.org/ and contact Danielle Boyce at danielle@boycedatascience.com. If both of you are interested, I would be glad to make an introduction.
+**Subject line**<br>
+Exploring [question] in [region]
 
-Ask permission before sharing someone's contact details or making a group introduction. Keep confidential project information out of an initial message.
+Hello [name],
 
-## A message for an organization with a story to tell
+I’m exploring [question] for [audience]. The first step is [small task]. I came across [partner] through [public resource] and would like to understand [specific point].
 
-> Do you have a story that deserves more than a static page? GeOALS can advise on or help create an ArcGIS StoryMap: an interactive narrative combining text, photos, video, audio, charts and, where useful, maps. We can help plan the story, build it with your team or teach you how to maintain it.
+Would you be interested in a brief discussion, or is there a public resource you would recommend?
+
+Thank you,<br>
+[Name]
+
+Ask before sharing another person’s contact information. Keep participant details and confidential project material out of the message.
+
+## Plan a story with a partner {#a-message-for-an-organization-with-a-story-to-tell}
+
+Identify what a reader should understand after seeing the story. For a map of ALS care, show how crossing a county boundary changes the nearest clinic. Explain which transport and service barriers remain unknown. Review [project roles](services.md#tell-a-story-with-storymaps) before assigning tasks.
 
 ## A small outreach plan
 
-1. Identify one audience: a research team, clinic, advocacy organization, student group or community partner.
-2. Choose one relevant example, such as a [StoryMap](../maps/storymaps.md), [training topic](../grants/training.md) or [environmental study example](../environment/examples.md).
-3. Offer a specific next step: a conversation about a question, a demonstration, a training discussion or a volunteer task.
-4. Follow up only with permission. Record the topic and agreed next step without collecting health information.
+1. Pick one audience and one question from the table.
+2. Choose a [published story](../maps/storymaps.md) or a [synthetic exercise](../grants/training.md#example-project-idea).
+3. Ask which information is missing and how it would change the decision.
+4. Record recurring questions without personal details. Follow up only with permission.
 
 ## Materials to prepare for an event
 
-- A link or QR code to the public GeOALS website or this public site's Work and volunteer page
-- A short introduction and one example relevant to the audience
-- The [services overview](services.md), [volunteer roles](volunteer.md) and contact details
-- Permission for any person's name, quote, photograph or story used in materials
-- A way to distinguish general inquiries, volunteer inquiries and future research participation
-
-Use current public pages when creating a QR code. Do not link to the private source repository. Do not collect a list of people with ALS or residential histories at an awareness event; any future study intake belongs in the approved secure workflow.
+Bring a plain-language summary, a dated source list, an accessible copy of any map and a link to the public project page. Keep research enrollment and collection of residential histories separate from general outreach.

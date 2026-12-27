@@ -1,17 +1,18 @@
 site_name: GIS Commons
-site_description: Geographic information systems, maps, environmental exposure research, and data standards for ALS and other neurodegenerative diseases.
-site_url: https://boycelab.github.io/gis-commons/
-copyright: Content CC BY 4.0. Maps and stories retain their original credits.
+site_description: An independent guide to geography and health. Explore tools, data sets, researchers and questionnaires for ALS, other neurodegenerative diseases and environmental research.
+site_url: https://giscommons.boycedatascience.com/
+copyright: GIS Commons · Danielle Boyce · Original content CC BY 4.0. Linked resources retain their own credits and terms.
 theme:
   name: material
   custom_dir: overrides
+  logo: assets/mark.svg
+  favicon: assets/mark.svg
   features:
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
     - navigation.top
-    - navigation.footer
-    - navigation.indexes
+    - navigation.path
     - toc.follow
     - search.suggest
     - search.highlight
@@ -25,9 +26,15 @@ theme:
       accent: custom
       toggle: {icon: material/weather-sunny, name: Light mode}
   font: false
-extra_css: [assets/extra.css]
-extra_javascript: [assets/extra.js]
+extra:
+  generator: false
+extra_css: [assets/extra.css, assets/linkage.css]
+extra_javascript: [assets/extra.js, assets/directory.js, assets/linkage.js]
+hooks: [scripts/directory.py]
 markdown_extensions:
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - admonition
   - attr_list
   - md_in_html
@@ -37,42 +44,50 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
   - toc: {permalink: true, toc_depth: 3}
-# Exclude legacy private pages even when an update is copied over older files.
+# Do not publish legacy board materials.
 exclude_docs: |
   board/
 plugins:
   - search
 nav:
   - Home: index.md
-  - Start here:
+  - Field guide:
+      - Geography and health: start/field.md
       - GIS in plain language: start/gis-basics.md
-      - Learning paths by role: start/learning-paths.md
       - Glossary: start/glossary.md
-  - Maps and videos:
-      - GeoALS maps and apps: maps/tools.md
-      - Video gallery: maps/videos.md
-  - StoryMaps: maps/storymaps.md
-  - Esri toolbox:
-      - Crediting maps and software: esri/credits.md
-      - ArcGIS tools and training: esri/tools.md
-  - Environmental mapping:
-      - Overview and study design: environment/overview.md
-      - Exposure examples: environment/examples.md
-      - Data sources and linkage limits: environment/data-sources.md
-      - References and provenance: environment/references.md
-  - Standards and ontologies:
-      - The standards stack: standards/overview.md
-      - Communities to join: standards/communities.md
-  - Grant toolkit:
-      - Working with GeoALS on a grant: grants/index.md
-      - Grant starter ideas: grants/starter-ideas.md
-      - Training with GeoALS: grants/training.md
-      - Proposal language: grants/language.md
-      - Budget and letters: grants/budget.md
-      - Request checklist: grants/checklist.md
-  - Privacy:
-      - Location privacy and governance: governance/privacy.md
-  - About:
       - About GIS Commons: about/index.md
-      - Acknowledgements and sources: about/acknowledgements.md
-      - Suggest a resource or correction: about/contribute.md
+      - Sources and credits: about/acknowledgements.md
+      - Suggest a resource: about/contribute.md
+  - Directory:
+      - Resource directory: resources/index.md
+      - Question bank: resources/questions.md
+      - Data source guide: environment/data-sources.md
+      - Standards communities: standards/communities.md
+  - Maps & stories:
+      - Public maps: maps/tools.md
+      - StoryMaps: maps/storymaps.md
+      - Video gallery: maps/videos.md
+      - Crediting maps: esri/credits.md
+  - Research:
+      - Study design: environment/overview.md
+      - Residential history and EHRs: environment/linkage.md
+      - Exposure examples: environment/examples.md
+      - OMOP and other standards: standards/overview.md
+      - Location privacy: governance/privacy.md
+      - Research references: environment/references.md
+  - Projects:
+      - Plan a collaboration: work/index.md
+      - Project roles: work/services.md
+      - Volunteer ideas: work/volunteer.md
+      - Outreach examples: work/awareness.md
+      - Grant toolkit:
+          - Partnership options: grants/index.md
+          - Project ideas: grants/starter-ideas.md
+          - Proposal language: grants/language.md
+          - Budget and letters: grants/budget.md
+          - Request checklist: grants/checklist.md
+  - Training:
+      - Learning paths: start/learning-paths.md
+      - Residential history lab: training/linkage.md
+      - ArcGIS tools and training: esri/tools.md
+      - Plan a workshop: grants/training.md

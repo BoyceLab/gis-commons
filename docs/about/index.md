@@ -1,15 +1,18 @@
 # About GIS Commons
 
-**GIS Commons was developed by Danielle Boyce, a member of the board at GeoALS.**
+GIS Commons is an independent educational project by **Danielle Boyce**. It brings together geographic information systems (GIS), environmental epidemiology and biomedical informatics. The examples draw on ALS and other neurodegenerative diseases.
 
-This site is a guide to geographic information systems (GIS), public mapping tools and environmental research for ALS and other neurodegenerative diseases. It brings together maps, StoryMaps, videos, data standards and examples of how geographic questions can be studied.
+**Independence and affiliations.** Danielle works at the ALS Therapy Development Institute (ALS TDI) and serves on the GeoALS board. She developed this prototype in a personal capacity. The content does not represent ALS TDI, GeoALS, Esri or any other organization listed here. Inclusion does not imply endorsement in either direction.
 
-The environmental examples connect potential exposures with study approaches, data sources and published references. They describe research questions and limitations; a map or an observed association does not establish what caused an individual's ALS.
+## How resources are selected
 
-## Explore and contribute
+The [directory](../resources/index.md) includes public maps, research groups, studies, data sets, questionnaires, software, standards and training. Entries are alphabetical. The list is open to additions from any country or organization, and coverage is uneven. An omission is not a judgment about a program or person.
 
-- Learn about the organization at [GeoALS](https://www.geoals.org/).
-- See the [acknowledgements and sources](acknowledgements.md) for the organizations, creators and research behind these resources.
-- [Suggest a resource or correction](contribute.md).
+- **Research groups** are identified through public professional profiles, publications and project descriptions. A name identifies a documented contribution. It does not establish a current role or availability to collaborate.
+- **Studies and data sets** have different permissions. A study may collect a field without releasing it. A map of research centers gives no information about whether a study collected participants’ addresses.
+- **Published instruments** retain their own terms. The [original draft questions](../resources/questions.md) are unvalidated. The [training exercise](../training/linkage.md) uses entirely synthetic records.
+- **Study examples** illustrate methods and limits. They do not establish a cause of an individual’s illness. The examples and directory are not a systematic review.
 
-Original maps, videos and stories are credited to their creators. Grant examples are templates to adapt with a prospective partner; participation, resources and commitments must be agreed for each project.
+## Help improve coverage
+
+[Suggest a missing resource or correction](contribute.md) with a public source. For a data request, contact the organization that holds the data. See [credits and sources](acknowledgements.md) for authorship and original material.

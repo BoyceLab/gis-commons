@@ -1,30 +1,32 @@
-# Work and volunteer with GeOALS
+# Plan a collaboration {#work-and-volunteer-with-geoals}
 
-GeOALS brings together geographic analysis, research methods and communication to support the ALS community. Our expertise extends beyond maps to real world evidence, electronic health records, environmental epidemiology, AI, visualization and web design.
+A useful project brief identifies the question, who needs the answer and what a small first step could establish. These examples describe possible roles for independent teams planning ALS and other health geography projects.
 
-You can bring a research question, a story to tell, a skill to share or a few hours to help. Start with an activity below and agree on a manageable first task with us.
+## [Define project roles](services.md) {#work-with-our-experts}
 
-<div class="cards" markdown>
-<div class="card" markdown>
-### [Work with our experts](services.md)
-Research design, environmental analysis, EHR methods, AI evaluation, interactive websites and StoryMaps.
-</div>
-<div class="card" markdown>
-### [Volunteer with us](volunteer.md)
-Concrete roles for community members, students, researchers, designers and technical contributors, with examples of small first tasks.
-</div>
-<div class="card" markdown>
-### [Help others find us](awareness.md)
-Talking points, introductions, outreach examples and a practical awareness toolkit.
-</div>
-<div class="card" markdown>
-### [Plan a project or training](../grants/index.md)
-Partnership options, project ideas, expert-led training and proposal templates.
-</div>
-</div>
+Match the question to the skills needed for a first analysis, a data quality check or an accessible map.
+
+## [Design a volunteer task](volunteer.md) {#volunteer-with-us}
+
+Choose a bounded activity using public or synthetic material. Specify the time, reviewer and expected result.
+
+## [Prepare an introduction](awareness.md) {#help-others-find-us}
+
+Use a short email or event outline to ask a potential collaborator about one specific question.
+
+## [Plan a project or training](../grants/index.md) {#plan-a-project-or-training}
+
+Compare partnership options, adapt proposal language or draft a [workshop exercise](../grants/training.md).
 
 ## Start a conversation
 
-Email [Danielle Boyce](mailto:danielle@boycedatascience.com) with your organization or interests, what you hope to accomplish, the skills or support you need, your timing and an approximate budget or volunteer time commitment. A short description is enough to begin. Please do not send medical records, participant details, home addresses or private data in an introductory email.
+Use this short brief for a first discussion.
 
-We can help define the question, suggest a first deliverable and identify the expertise required. Paid project work, volunteering and participation in a research study are separate activities. Volunteering is not required to receive information about a study.
+| Prompt | Example |
+|---|---|
+| What decision could change? | Where to evaluate a new satellite clinic |
+| What can [partner] help assess? | Which services a clinic needs to qualify as a destination |
+| What can the team test first? | Whether a public directory distinguishes in-person and remote care |
+| What would count as a useful result? | A dated list of missing fields and questions for clinic staff |
+
+Keep personal health details and home addresses out of introductory messages. Discuss research participation, paid work and volunteering separately.

@@ -1,6 +1,19 @@
 # StoryMaps
 
-Story maps combine narrative, maps and media to explain how geography connects to people's lives. These published ArcGIS StoryMaps explore ALS care and advocacy. Open a story below to read it here, or follow its full-page link for more room to navigate the maps.
+Explore three ways to tell a story with maps. Open a reader here or follow the full-page link to the publisher. Each story reflects the work of its creators.
+
+## The places we carry
+
+A home near a river may draw drinking water from a distant system. Two people working at the same farm may do very different tasks. This GeoALS story about ALS, motor neuron disease and environmental exposures follows the questions that come after finding a place on the map.
+
+[Open The places we carry in a new tab](https://storymaps.arcgis.com/stories/731d6a18d2f24da78ba1ccb89a678597){ .md-button target="_blank" rel="noopener noreferrer" }
+
+<details class="story-panel">
+<summary>Read The places we carry here</summary>
+<iframe title="The places we carry, ALS, MND and environmental exposures" src="https://storymaps.arcgis.com/stories/731d6a18d2f24da78ba1ccb89a678597" loading="lazy" allowfullscreen></iframe>
+</details>
+
+Choose a location in the story. Which dates, activities or water sources would you need to ask about? Compare the [draft question bank](../resources/questions.md) with [published instruments](../resources/index.md?kind=Questionnaires).
 
 ## Patterns of Care in the U.S.
 
@@ -15,7 +28,7 @@ Pat Dolan examines access to ALS care through clinic locations, travel time and 
 <iframe title="Patterns of Care in the U.S. by Pat Dolan" src="https://storymaps.arcgis.com/stories/489d8da2358940818d3019b09e777155" loading="lazy" allowfullscreen></iframe>
 </details>
 
-**As you explore:** How do clinic locations, travel time and everyday barriers together affect access? Check the dates and geographic coverage of each map before using a finding in a presentation or proposal.
+How do clinic locations, travel time and everyday barriers together affect access? Check the dates and geographic coverage of each map before using a finding in a presentation or proposal.
 
 ## The Advocate
 
@@ -30,11 +43,11 @@ A story about Pat Dolan and the use of mapping in ALS advocacy. It offers an exa
 <iframe title="The Advocate, an ALS advocacy StoryMap" src="https://storymaps.arcgis.com/stories/936775e4a35b4cfaaa71877af2df9ff0" loading="lazy" allowfullscreen></iframe>
 </details>
 
-**As you explore:** Which maps help explain the issue, and what action does the narrative invite? For the current legislative tool, visit [GeoALS maps and apps](tools.md#glen-rouse-als-legislative-viewer).
+Which maps help explain the issue, and what action does the narrative invite? For the current legislative tool, visit [public maps](tools.md#glen-rouse-als-legislative-viewer).
 
 ## Learn to create a StoryMap
 
-Use [Esri's overview and StoryMaps learning resources](../esri/tools.md#learn-arcgis-storymaps) to get started. For a workshop tailored to your organization or research project, explore [Training with GeoALS](../grants/training.md), including story planning, guided practice and feedback from an expert.
+Use [Esri's overview and StoryMaps learning resources](../esri/tools.md#learn-arcgis-storymaps) to get started. Use the [workshop outline](../grants/training.md) to plan a group exercise with a synthetic example and a review of sources.
 
 ## More stories and ways to use them
 

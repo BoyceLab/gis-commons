@@ -1,8 +1,8 @@
 # GIS in plain language
 
-A geographic information system (GIS) stores information together with its location, so that separate data sets can be compared because they describe the same place. A list of ALS clinics and a table of population by county have nothing in common until both are placed on a map. Once they are, a question such as "how many people live more than 90 minutes from a clinic" has an answer.
+A geographic information system (GIS) connects information through place. Start with clinic locations, add the roads people can travel on, then add population estimates. Together these layers can help estimate how many people live more than 90 minutes from a clinic.
 
-This page covers the ideas behind every GeoALS map. It is an orientation, and the [learning paths](learning-paths.md) link to full courses.
+For more examples, visit the [field guide](field.md) or choose a [learning path](learning-paths.md).
 
 ## Layers
 

@@ -1,47 +1,60 @@
 # GIS Commons
 
-> **Prototype only.** This site is not finalized and does not represent the views of Esri or GeoALS.
+[Visit GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [Question bank](https://giscommons.boycedatascience.com/resources/questions/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
 
-A resource on geographic information systems, mapping, environmental exposure research, data standards and ontologies for ALS and other neurodegenerative diseases. Developed by Danielle Boyce, a member of the board at GeoALS.
+GIS Commons is an independent educational prototype developed by Danielle Boyce. It does not represent ALS TDI, GeoALS, Esri or other listed organizations. Inclusion does not imply endorsement.
 
-Site: https://boycelab.github.io/gis-commons/
+The site starts with health geography, then uses ALS and other neurodegenerative diseases to explore access to care, registry participation and environmental research.
 
-## What is here
+## Find the content
 
-| Folder | Contents |
+| Section | Source |
 |---|---|
-| `docs/start/` | GIS orientation, learning paths by role, glossary |
-| `docs/maps/` | GeoALS public apps, embedded StoryMaps and the video gallery |
-| `docs/esri/` | ArcGIS product directory, free training, crediting maps and software |
-| `docs/standards/` | Standards and ontologies for location and environmental context |
-| `docs/grants/` | Grant toolkit: partnership arrangements, expert-led training, starter ideas, language, budget text, letters, checklist |
-| `docs/governance/` | Location privacy practices |
-| `docs/environment/` | Six exposure examples, study designs, environmental data sources, references and workbook provenance |
-| `docs/about/` | Developer attribution, sources and email feedback |
-| `overrides/` | Theme override |
-| `data/videos.yml` | The video list behind the gallery |
-| `scripts/` | `generate.py` builds the gallery page; `update_videos.py` adds new uploads |
-| `.github/` | Workflows for deployment, video refresh and link checking; issue templates |
+| Field guide, glossary and site policies | `docs/start/`, `docs/about/` |
+| Directory and original draft questions | `docs/resources/`, `data/*.yml`, `scripts/directory.py` |
+| Maps, StoryMaps and videos | `docs/maps/`, `data/videos.yml`, `scripts/generate.py` |
+| Research methods, data sources and privacy | `docs/environment/`, `docs/standards/`, `docs/governance/` |
+| Collaboration and proposal examples | `docs/work/`, `docs/grants/` |
+| Training and synthetic exercise | `docs/start/learning-paths.md`, `docs/esri/`, `docs/training/`, `docs/assets/linkage.*` |
+| Navigation and shared presentation | `mkdocs.yml`, `overrides/main.html`, `docs/assets/` |
 
-## Publish
+## Edit the directory
 
-1. Copy the package contents into the root of your repository, alongside `mkdocs.yml` and `.github/`, rather than into a nested folder. Keep the repository private if desired.
-2. In the repository settings, under Pages, set the source to GitHub Actions.
-3. Push to `main`, or run "Build and deploy site" from the Actions tab. The workflow builds MkDocs and publishes only the generated site.
-4. Open the Pages site using "Visit site" in Settings > Pages. The repository Code page continues to show this README.
+To add or remove an entry, edit one YAML list. Use `data/teams.yml` for research teams, `data/instruments.yml` for questionnaires, `data/programs.yml` for study programs and related data, or `data/resources.yml` for other resources. Remove an entire entry from its title through its final field to unlist it. The MkDocs hook validates the entries, sorts them alphabetically and creates the directory and its CSV together.
 
-Do not deploy the source root or `docs/` directly from a branch: MkDocs must build the HTML first. The Pages publishing options available to a private repository depend on the account plan and organization settings.
-
-When updating an older checkout, delete the old `docs/board/` folder. The configuration also excludes `board/` from builds, including stale copies left by an overlay update. Keep the separate board briefing outside `docs/`; it is not included in this package. No source repository link or edit button is shown on the public site.
-
-## Build locally
-
+```yaml
+- title: Name used by the publisher
+  kind: Data sets
+  topics: [Exposure, Mapping]
+  scope: Country or region
+  access: Application
+  url: https://example.org/project
+  evidence_url: https://example.org/documentation
+  note: Describe the documented fields, access route and a limitation in plain language.
 ```
-pip install -r requirements.txt
+
+- Choose a kind from People, Programs, Data sets, Questionnaires, Tools or Training.
+- Choose topics from Care access, Exposure, Mapping, Place history, Registries or Standards.
+- Use Public, Registration, Application, Contact or Varies for access to the described material. A public overview does not imply open participant data.
+- Check the provider's source. Include the optional `evidence_url` if a second page documents the fields or methods. A list of study sites alone cannot establish collection of residential histories.
+- Keep draft questions and synthetic data explicitly labeled. Use only public professional references for people. Avoid ranking or recommending organizations.
+
+## Build and check
+
+Run these commands from the repository root in a Python 3.12 environment.
+
+```sh
+python -m pip install -r requirements.txt
 python scripts/generate.py
-mkdocs serve
+python -m mkdocs build --strict
+python scripts/check_site.py
+python -m mkdocs serve
 ```
+
+The check verifies internal links, page anchors, directory counts and exclusion of board pages from the build. External links need separate checks. The video workflow proposes updates for review. Change the gallery generator or its YAML source before regenerating the Markdown.
+
+Pushes to `main` trigger the existing GitHub Actions deployment. Publish the generated site through Pages. Do not serve the source tree as the site. The board exclusion applies only to the site build. Files committed to a public repository remain publicly accessible. Never add confidential materials or participant data to this repository.
 
 ## License
 
-Content: Creative Commons Attribution 4.0 International. Code: MIT. See `LICENSE`.
+Original content is CC BY 4.0 and code is MIT. See [LICENSE](LICENSE). Linked materials retain their own terms. Public Sans and Source Serif 4 are bundled with their SIL Open Font Licenses in `docs/assets/fonts/`.

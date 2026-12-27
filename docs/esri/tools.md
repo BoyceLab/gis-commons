@@ -1,21 +1,21 @@
 # ArcGIS tools and training
 
-The Esri products behind GeoALS maps, what each is for, and where to learn it. Product pages are Esri's own.
+This independent guide links to Esri’s product documentation and training. GIS Commons does not represent Esri. For other options, see [open source tools](../start/learning-paths.md#open-source-tools) or [browse the directory](../resources/index.md?kind=Tools).
 
-<p><a href="#products-geoals-uses">Products GeoALS uses</a> · <a href="#products-for-analysis-and-development">Analysis and development</a> · <a href="#training-resources">Training resources</a> · <a href="#learn-arcgis-storymaps">StoryMaps training</a> · <a href="#training-with-geoals">Training with GeoALS</a> · <a href="#community-and-support">Community and support</a></p>
+[Jump to training](#training-resources) · [Learn StoryMaps](#learn-arcgis-storymaps) · [Explore development tools](#products-for-analysis-and-development)
 
-## Products GeoALS uses
+## Web maps and applications {#products-geoals-uses}
 
-| Product | What it is for | GeoALS example |
+| Product | What it is for | Example use |
 |---|---|---|
-| [ArcGIS Online](https://www.esri.com/en-us/arcgis/products/arcgis-online/overview) | Cloud mapping: hosted layers, web maps, sharing and analysis | The hosted clinic database and every web map |
+| [ArcGIS Online](https://www.esri.com/en-us/arcgis/products/arcgis-online/overview) | Cloud mapping: hosted layers, web maps, sharing and analysis | Host a public clinic layer |
 | [ArcGIS Hub](https://www.esri.com/en-us/arcgis/products/arcgis-hub/overview) | A public site that organizes maps, data and stories around an initiative | The ALS Geospatial Hub |
 | [ArcGIS Experience Builder](https://www.esri.com/en-us/arcgis/products/arcgis-experience-builder/overview) | Web apps assembled from maps, lists, filters and text without code | Advisor Locator, Legislative Viewer |
 | [ArcGIS Dashboards](https://www.esri.com/en-us/arcgis/products/arcgis-dashboards/overview) | Live charts, counts and maps on one screen | Clinic review summaries |
 | [ArcGIS Survey123](https://www.esri.com/en-us/arcgis/products/arcgis-survey123/overview) | Form-based data collection that writes to a hosted layer | The Ed Mytych Advisor Survey and the add-a-clinic form |
 | [ArcGIS StoryMaps](https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/overview) | Narrative pages that combine text, maps and media | Patterns of Care in the U.S. |
 | [ArcGIS Living Atlas of the World](https://livingatlas.arcgis.com/) | Curated ready-to-use layers, including census and federal data | Boundaries, demographics and context layers |
-| [ArcGIS Location Platform](https://www.esri.com/en-us/arcgis/products/arcgis-location-platform/overview) | Location services for developers: basemaps, geocoding, routing | Named on the GeoALS site as the platform under the Hub |
+| [ArcGIS Location Platform](https://www.esri.com/en-us/arcgis/products/arcgis-location-platform/overview) | Location services for developers: basemaps, geocoding, routing | Estimate routes between public facilities |
 
 ## Products for analysis and development
 
@@ -59,11 +59,9 @@ For ALS examples, explore [Patterns of Care in the U.S. and The Advocate](../map
 
 Check the access requirements listed with each lesson. The guided *Get started* exercise currently requires a User, Publisher or Administrator role in an ArcGIS organization. A free learning resource does not necessarily include software access.
 
-## Training with GeoALS
+## Plan a group exercise {#training-with-geoals}
 
-GeoALS experts can provide training tailored to a research team, clinic, community organization or advocacy group. Topics include GIS fundamentals, **ArcGIS StoryMaps**, maps and dashboards, environmental data linkage, data standards and location privacy.
-
-Training can be a workshop, a short course or a component of a larger research project. See [Training with GeoALS](../grants/training.md) for topics, formats and an example project scope, or include it in a [grant or partnership proposal](../grants/index.md#ways-to-include-geoals).
+Try the [residential history lab](../training/linkage.md) with synthetic data. Then use the [workshop outline](../grants/training.md) to plan an exercise with maps or a story. Discuss what changes if the same question is studied in another region.
 
 ## Community and support
 

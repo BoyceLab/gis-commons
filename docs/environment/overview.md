@@ -2,6 +2,8 @@
 
 Environmental mapping connects where a person lived or worked, and when, with information about the surrounding environment. In ALS research, it can help define exposure hypotheses, select measurements and investigate differences in disease occurrence, progression or survival.
 
+For a worked method, [link a residential history to an EHR](linkage.md) or [try the synthetic training lab](../training/linkage.md).
+
 Start with the [six exposure examples](examples.md), then use the [data source guide](data-sources.md) to identify a suitable layer. Each example links to research papers and explains what additional information would strengthen the study.
 
 !!! note "How to read the examples"
@@ -39,7 +41,7 @@ These are proposed design choices, not results. Define slow progression or long-
 
 ## Connect the examples to standards
 
-Keep the environmental context, exposure event and laboratory result distinguishable. The [standards stack](../standards/overview.md) describes the resources; the table below shows how they could be used in these examples.
+Keep the environmental context, exposure event and laboratory result distinguishable. The [standards guide](../standards/overview.md) describes the resources; the table below shows how they could be used in these examples.
 
 | Record | Representation to consider | Preserve alongside it |
 |---|---|---|

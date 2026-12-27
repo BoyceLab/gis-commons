@@ -1,0 +1,133 @@
+- title: University of Michigan ALS exposome research
+  kind: People
+  topics: [Exposure, Place history]
+  scope: United States
+  access: Public
+  url: https://medresearch.umich.edu/research-news/air-pollution-and-als
+  evidence_url: https://medresearch.umich.edu/labs-departments/centers/als/research/exposome
+  note: Meredith Pedde, Sara Adar, Stephen Goutman, Eva Feldman and colleagues linked air pollution estimates near homes to changes in physical function. The university summarizes the study without sharing residential records.
+
+- title: Dartmouth-Hitchcock northern New England ALS study
+  kind: People
+  topics: [Mapping, Exposure]
+  scope: United States
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/23881670/
+  note: Tracie Caller, Jonathan Chipman, Nicholas Field and Elijah Stommel studied ALS incidence across census block groups in Maine, New Hampshire and Vermont. The abstract describes cluster detection. A cluster alone cannot identify a cause.
+
+- title: CDC and ATSDR study of distance to ALS clinics
+  kind: People
+  topics: [Care access, Registries, Mapping]
+  scope: United States
+  access: Public
+  url: https://www.cdc.gov/als/php/olderpubs/a-spatial-analysis-of-amyotrophic-lateral-sclerosis-als-cases-in-the-united-states-and-their.html
+  evidence_url: https://pubmed.ncbi.nlm.nih.gov/29262737/
+  note: D. Kevin Horton, Shannon Graham, Paul Mehta and colleagues used 2013 National ALS Registry data to estimate distance from cities to multidisciplinary clinics. The published analysis measures proximity. Actual travel times can differ.
+
+- title: Harvard study of military exposures and ALS
+  kind: People
+  topics: [Exposure]
+  scope: United States
+  access: Public
+  url: https://www.cdc.gov/als/hcp/aboutalsregistryresearchapplicationinfo/external-research.html
+  note: The CDC funding summary describes Marc Weisskopf’s plan to link defense and veterans’ records to study military occupations, deployment and injuries. The entry describes the research question without giving a risk estimate.
+
+- title: Canada and France ALS case-control study
+  kind: People
+  topics: [Exposure]
+  scope: Canada and France
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/35084274/
+  note: Marie Beaudin, François Salachas, Pierre-François Pradat and Nicolas Dupré used telephone interviews to study potential ALS risk factors. The abstract distinguishes reported pesticide exposure at work and at home. It does not include the questionnaire.
+
+- title: Latin American Epidemiology Network for ALS (LAENALS)
+  kind: People
+  topics: [Exposure, Registries]
+  scope: Chile, Cuba and Uruguay
+  access: Public
+  url: https://www.cdc.gov/als/php/publications/the-latin-american-epidemiology-network-for-als-laenals.html
+  evidence_url: https://pubmed.ncbi.nlm.nih.gov/37865869/
+  note: Patricia Lillo, Tatiana Zaldivar, Abayuba Perna and colleagues described a network comparing ALS across three populations. The public sources describe environmental research questions and a shared Spanish-language register.
+
+- title: Euro-MOTOR occupational exposure study
+  kind: People
+  topics: [Exposure, Registries]
+  scope: Ireland, Italy and the Netherlands
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/30850472/
+  note: Anne Visser, Fabrizio D’Ovidio, Susan Peters and collaborators collected job histories from participants across five registries. The abstract describes how they estimated exposure to dust and diesel exhaust by job.
+
+- title: Trinity College Dublin and the Irish ALS Register
+  kind: People
+  topics: [Registries, Mapping]
+  scope: Ireland
+  access: Public
+  url: https://www.tara.tcd.ie/items/af173833-789d-4830-8d3a-cec66d3fe05c
+  note: James Rooney, Orla Hardiman and colleagues combined register and census data to map ALS incidence across electoral divisions. The university archive provides their paper on patterns from 1995 to July 2013.
+
+- title: Motor Neuron Disease Register study in England
+  kind: People
+  topics: [Registries, Mapping]
+  scope: United Kingdom
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/32940088/
+  note: Sarah Opie-Martin, Kevin Talbot, Ammar Al-Chalabi and colleagues estimated incidence using postcodes and census populations. The abstract covers six sites in England although the register also covers Wales and Northern Ireland.
+
+- title: University Medical Center Utrecht study of MND geography
+  kind: People
+  topics: [Place history, Mapping, Registries]
+  scope: Netherlands
+  access: Public
+  url: https://research-portal.uu.nl/files/95644198/e1227.full.pdf
+  note: Adriaan de Jongh, Ruben van Eijk and colleagues mapped motor neuron disease using each person’s longest-held address since 1990. The open paper explains how they combined small areas before estimating local risk.
+
+- title: Karolinska Institutet air pollution study
+  kind: People
+  topics: [Exposure, Place history]
+  scope: Sweden
+  access: Public
+  url: https://news.ki.se/air-pollution-may-increase-the-risk-of-als
+  evidence_url: https://ki.se/en/imm/research/units-at-imm/unit-of-integrative-epidemiology/amyotrophic-lateral-sclerosis-als
+  note: Jing Wu, Fang Fang and colleagues estimated air pollution at home addresses up to ten years before motor neuron disease diagnosis. The institute summarizes comparisons with siblings and population controls.
+
+- title: University of Cape Town Neurology Research Group
+  kind: People
+  topics: [Registries]
+  scope: South Africa
+  access: Public
+  url: https://health.uct.ac.za/coin/contacts/jeannine-heckmann
+  evidence_url: https://pubmed.ncbi.nlm.nih.gov/32888367/
+  note: Jeannine Heckmann and collaborators studied ALS incidence in the Western Cape over four years. The linked abstract explains how they compared two sources to estimate missing cases. Findings are regional.
+
+- title: Seoul National University air pollution and ALS study
+  kind: People
+  topics: [Exposure, Care access]
+  scope: South Korea
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/30622072/
+  note: Woojae Myung, Hyewon Lee and Ho Kim compared short-term air pollution estimates with ALS emergency visits in Seoul. The abstract describes emergency visits, which may occur long after ALS symptoms begin.
+
+- title: Macquarie University MND surveillance project
+  kind: People
+  topics: [Mapping, Exposure]
+  scope: Australia
+  access: Public
+  url: https://lighthouse.mq.edu.au/article/february-2025/australian-first-map-to-track-motor-neuron-disease-clusters
+  note: Dominic Rowe and colleagues mapped postcodes from a motor neuron disease clinic in New South Wales. The project description explains the source of the map. Clinic counts alone cannot establish population incidence.
+
+- title: Massey University occupational and environmental MND study
+  kind: People
+  topics: [Exposure]
+  scope: New Zealand
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/35318275/
+  note: Grace Xia Chen and colleagues compared occupational histories in New Zealand. The study used a questionnaire to ask about pesticides and other exposures for each job.
+
+- title: University of Pittsburgh air toxics study
+  kind: People
+  topics: [Exposure, Mapping, Registries]
+  scope: United States
+  access: Public
+  url: https://pubmed.ncbi.nlm.nih.gov/37993052/
+  evidence_url: https://calendar.pitt.edu/event/association_between_amyotrophic_lateral_sclerosis_and_environmental_exposures_a_case-control_study
+  note: Fan Wu, Evelyn Talbott and colleagues linked census tract estimates for 34 air pollutants to residential ZIP codes. The dissertation abstract describes a comparison with street address assignments among controls.

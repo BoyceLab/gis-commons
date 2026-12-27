@@ -1,0 +1,399 @@
+- title: AirData monitor measurements, US EPA
+  kind: Data sets
+  topics:
+  - Exposure
+  - Mapping
+  scope: United States
+  access: Public
+  url: https://aqs.epa.gov/aqsweb/airdata/download_files.html
+  note: Download daily summaries by pollutant and monitoring station. Check how far the nearest monitor
+    is from each area and which dates it covers.
+- title: Air quality downscaler predictions, US EPA
+  kind: Data sets
+  topics:
+  - Exposure
+  - Mapping
+  - Place history
+  scope: United States
+  access: Public
+  url: https://www.epa.gov/hesc/rsig-related-downloadable-data-files
+  note: Daily modeled PM₂.₅ and ozone at census tract centroids. Check the boundary year, coverage and
+    model version before linking a residential history.
+- title: CDC/ATSDR Social Vulnerability Index (SVI)
+  kind: Data sets
+  topics:
+  - Mapping
+  - Care access
+  scope: United States
+  access: Public
+  url: https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html
+  note: Download area rankings and definitions. Choose a reference population and release year. A tract
+    rank describes neighborhood context and cannot establish individual circumstances.
+- title: CDC PLACES
+  kind: Data sets
+  topics:
+  - Mapping
+  - Care access
+  scope: United States
+  access: Public
+  url: https://www.cdc.gov/places/about/index.html
+  note: Small-area estimates of selected health measures at several geographic scales. Check the measure
+    definitions and uncertainty. These are modeled estimates, not counts of ALS cases.
+- title: Census geographic relationship files
+  kind: Data sets
+  topics:
+  - Mapping
+  - Place history
+  scope: United States
+  access: Public
+  url: https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html
+  note: Identify tracts split or combined between 2010 and 2020. A boundary relationship alone does not
+    specify population weights.
+- title: Cyanobacteria Assessment Network (CyAN), US EPA
+  kind: Tools
+  topics:
+  - Exposure
+  - Mapping
+  scope: United States
+  access: Public
+  url: https://www.epa.gov/water-research/cyanobacteria-assessment-network-application-cyan-app
+  note: Explore satellite indicators for large water bodies. Check resolution and cloud cover. Separate
+    bloom indicators from measured toxin levels or water contact.
+- title: ESA WorldCover
+  kind: Data sets
+  topics:
+  - Mapping
+  - Exposure
+  scope: Global
+  access: Public
+  url: https://esa-worldcover.org/en
+  note: Global land cover maps at 10 m resolution for 2020 and 2021. Use to describe land around a location.
+    Crop cover by itself gives no information about pesticide use.
+- title: OpenStreetMap
+  kind: Data sets
+  topics:
+  - Mapping
+  - Care access
+  scope: Global
+  access: Public
+  url: https://www.openstreetmap.org/export
+  evidence_url: https://www.openstreetmap.org/copyright
+  note: Open map data on roads, paths and places. Check local completeness, routing assumptions, license
+    obligations and attribution before making travel estimates.
+- title: Pesticide National Synthesis Project, USGS
+  kind: Data sets
+  topics:
+  - Exposure
+  - Mapping
+  scope: United States
+  access: Public
+  url: https://water.usgs.gov/nawqa/pnsp/usage/maps/
+  note: Explore annual agricultural pesticide use estimates by chemical. County estimates have limits
+    for individual linkage. Check changes to seed treatment coverage from 2015.
+- title: Toxics Release Inventory, US EPA
+  kind: Data sets
+  topics:
+  - Exposure
+  - Mapping
+  scope: United States
+  access: Public
+  url: https://www.epa.gov/toxics-release-inventory-tri-program
+  note: Annual reported releases for covered facilities. Separate air, water and land releases and check
+    reporting thresholds before measuring proximity.
+- title: UK Biobank environmental data
+  kind: Data sets
+  topics:
+  - Exposure
+  - Place history
+  scope: United Kingdom
+  access: Application
+  url: https://community.ukbiobank.ac.uk/hc/en-gb/articles/23472796568861-What-types-of-data-are-available-in-UK-Biobank
+  note: Explore available environmental measures alongside participant health data. Check field descriptions
+    and approved geography before designing an analysis.
+- title: ALS Clinic Advisor, GeoALS
+  kind: Tools
+  topics:
+  - Mapping
+  - Care access
+  scope: Global
+  access: Public
+  url: https://experience.arcgis.com/experience/8ec9920c6a9441d9803dcaf7935a67b7
+  note: Locate ALS and motor neuron disease clinics. Confirm services and appointment requirements with
+    each clinic.
+- title: ALS Geospatial Hub, GeoALS
+  kind: Tools
+  topics:
+  - Mapping
+  - Care access
+  scope: Global
+  access: Public
+  url: https://als-geospatial-hub-nonprofit.hub.arcgis.com/
+  note: Browse public maps, contributors and stories about care, advocacy and ALS research. Check the
+    year and coverage of each layer.
+- title: GeoALS
+  kind: Programs
+  topics:
+  - Mapping
+  - Place history
+  - Care access
+  scope: United States
+  access: Public
+  url: https://www.geoals.org/our-work
+  note: Public project summaries describe mapping access to care and residential history collaborations
+    with the National ALS Registry and ALS TDI. Inquire with each study about data access.
+- title: Glen Rouse ALS Legislative Viewer, GeoALS
+  kind: Tools
+  topics:
+  - Mapping
+  scope: United States
+  access: Public
+  url: https://experience.arcgis.com/experience/432276c3289a4839be09c409b817ebd2
+  note: Review districts, ALS legislation and caucus participation. Confirm the session and bill number
+    against official records.
+- title: Esri ArcGIS StoryMaps
+  kind: Tools
+  topics:
+  - Mapping
+  scope: Global
+  access: Varies
+  url: https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/resources
+  note: Combine maps, text and accessible media in a narrative. Check account and publishing requirements
+    for the features you plan to use.
+- title: Esri ArcGIS Fundamentals
+  kind: Training
+  topics:
+  - Mapping
+  scope: Global
+  access: Varies
+  url: https://www.esri.com/en-us/training/catalog/618ac4474a893555070a7101/arcgis-fundamentals
+  note: Learning plan for working with geographic information and building maps. Course and software access
+    can vary.
+- title: Esri GIS Basics
+  kind: Training
+  topics:
+  - Mapping
+  scope: Global
+  access: Registration
+  url: https://www.esri.com/training/catalog/5d9cd7de5edc347a71611ccc/gis-basics/
+  note: Introductory web course on geographic information, map layers and spatial questions. Check sign-in
+    requirements.
+- title: Esri health GIS tutorials
+  kind: Training
+  topics:
+  - Mapping
+  - Care access
+  scope: Global
+  access: Varies
+  url: https://community.esri.com/discussion/1241346/presenting-health-gis-curriculum
+  note: Health examples for learning spatial analysis. Check each lesson for software requirements.
+- title: Geocomputation with Python
+  kind: Training
+  topics:
+  - Mapping
+  scope: Global
+  access: Public
+  url: https://py.geocompx.org/
+  note: Open textbook with worked examples of reading, transforming and analyzing spatial data using Python.
+- title: Geocomputation with R
+  kind: Training
+  topics:
+  - Mapping
+  scope: Global
+  access: Public
+  url: https://r.geocompx.org/
+  note: Open textbook on vector and raster data, geographic operations, analysis and reproducible workflows
+    in R.
+- title: OHDSI GIS working group
+  kind: Programs
+  topics:
+  - Mapping
+  - Standards
+  - Exposure
+  scope: Global
+  access: Public
+  url: https://ohdsi.github.io/GIS/
+  note: Documentation for connecting geography, environmental exposures and social determinants of health
+    to the OMOP Common Data Model. Explore the Gaia tools and vocabulary resources.
+- title: OHDSI GIS schema extensions for OMOP
+  kind: Tools
+  topics:
+  - Place history
+  - Exposure
+  - Standards
+  scope: Global
+  access: Public
+  url: https://ohdsi.github.io/GIS/schema-extensions.html
+  note: Review LOCATION_HISTORY and EXTERNAL_EXPOSURE and how they connect to clinical records. Confirm
+    that a contributing site implements these extensions.
+- title: OHDSI GIS tutorial on linking people to exposures
+  kind: Training
+  topics:
+  - Place history
+  - Standards
+  - Exposure
+  scope: Global
+  access: Public
+  url: https://ohdsi.github.io/GIS/tutorial-exercise-3.html
+  note: Follow the example joining residential intervals to environmental estimates and constructing cohorts
+    in OMOP. Check the tutorial prerequisites before running the SQL.
+- title: OMOP Common Data Model, OHDSI
+  kind: Tools
+  topics:
+  - Standards
+  - Registries
+  scope: Global
+  access: Public
+  url: https://ohdsi.github.io/CommonDataModel/
+  note: Review core clinical tables and conventions before planning a GIS extension. Verify versions and
+    local implementation of location fields.
+- title: Environmental Conditions, Treatments and Exposures Ontology (ECTO)
+  kind: Tools
+  topics:
+  - Standards
+  - Exposure
+  scope: Global
+  access: Public
+  url: https://obofoundry.org/ontology/ecto.html
+  note: Look up terms for exposure events. Keep route, duration, evidence and original wording with the
+    selected concept when available.
+- title: Environment Ontology (ENVO)
+  kind: Tools
+  topics:
+  - Standards
+  - Exposure
+  scope: Global
+  access: Public
+  url: https://obofoundry.org/ontology/envo.html
+  note: Describe environmental features, materials and settings with stable terms while preserving local
+    identifiers for actual places.
+- title: GA4GH Phenopackets
+  kind: Tools
+  topics:
+  - Standards
+  - Registries
+  scope: Global
+  access: Public
+  url: https://phenopacket-schema.readthedocs.io/en/latest/phenopacket.html
+  note: Review the fields available for clinical features and measurements. Plan a separate linked structure
+    for residential histories and area estimates when needed.
+- title: HL7 FHIR R4 Address
+  kind: Tools
+  topics:
+  - Standards
+  - Place history
+  scope: Global
+  access: Public
+  url: https://hl7.org/fhir/R4/datatypes.html#Address
+  note: Check address use, type and period before interpreting any electronic health record address as
+    a residence.
+- title: QGIS
+  kind: Tools
+  topics:
+  - Mapping
+  scope: Global
+  access: Public
+  url: https://qgis.org/
+  note: Open source desktop GIS for viewing layers, linking spatial data and producing maps.
+- title: PostGIS
+  kind: Tools
+  topics:
+  - Mapping
+  scope: Global
+  access: Public
+  url: https://postgis.net/
+  note: Spatial extension for PostgreSQL. Useful for repeatable point-in-polygon joins, distance calculations
+    and checks of geographic boundaries.
+- title: The places we carry, GeoALS
+  kind: Training
+  topics:
+  - Exposure
+  - Place history
+  - Mapping
+  scope: Global
+  access: Public
+  url: https://storymaps.arcgis.com/stories/731d6a18d2f24da78ba1ccb89a678597
+  note: An ALS and MND StoryMap about homes, jobs and possible exposure pathways. Use it to discuss what
+    else to ask after locating a home on a map.
+- title: WHO Geolocated Health Facilities Data initiative
+  kind: Programs
+  topics:
+  - Care access
+  - Mapping
+  - Standards
+  scope: Global
+  access: Public
+  url: https://www.who.int/news-room/questions-and-answers/item/global-health-facilities-database
+  note: Background on national facility lists and geographic identifiers. Check national sources for available
+    locations and whether they identify specialist services.
+- title: International Alliance of ALS/MND Associations
+  kind: Programs
+  topics: [Care access, Mapping]
+  scope: Global
+  access: Public
+  url: https://www.als-mnd.org/find-als-mnd-association/?mtype=member
+  note: Find member organizations by country. Each organization can describe its local services, research activities and availability of geographic data.
+- title: Health and Retirement Study Environmental Quality Index files
+  kind: Data sets
+  topics: [Place history, Exposure]
+  scope: United States
+  access: Application
+  url: https://hrs.isr.umich.edu/data-products/restricted-data/available-products/15787
+  note: Contextual measures of air, water, land, built environment and social conditions for aging research. Use requires restricted geographic data and the MiCDA secure environment.
+- title: Fox Insight environmental exposure questionnaires
+  kind: Questionnaires
+  topics: [Exposure, Registries]
+  scope: Global
+  access: Public
+  url: https://foxden.michaeljfox.org/insight/resources/Fox_Insight_Data_Dictionary_2025-03-14.pdf
+  evidence_url: https://foxinsight-info.michaeljfox.org/
+  note: Search this 2025 Parkinson’s research data dictionary for “Environmental Exposure Questionnaire.” Check instrument versions and availability separately from the public documentation.
+- title: National Institute on Aging workshop on the exposome and brain aging
+  kind: Training
+  topics: [Exposure]
+  scope: United States
+  access: Public
+  url: https://www.nia.nih.gov/sites/default/files/2021-12/Understanding-the-Role-of-the-Exposome-Meeting-Summary.pdf
+  note: Workshop summary on lifetime exposures, Alzheimer’s disease and related dementias. Compare the measurement questions with those in other neurodegenerative disease studies.
+- title: OHDSI GIS tutorial series
+  kind: Training
+  topics: [Exposure, Standards, Mapping]
+  scope: Global
+  access: Public
+  url: https://ohdsi.github.io/GIS/tutorial.html
+  note: Follow a question from choosing an exposure source through spatial and temporal linkage in Gaia, OMOP integration and analysis.
+- title: MND Association environmental research overview
+  kind: Training
+  topics: [Exposure]
+  scope: United Kingdom
+  access: Public
+  url: https://www.mndassociation.org/research/new-scientist-live/our-new-scientist-live-activities/new-scientist-live-why-do-some-people
+  note: Read an introduction to research on motor neurone disease, including uncertainty around environmental risk factors. Useful for discussing why studies may reach different conclusions.
+- title: ALS Society of Canada research summaries
+  kind: Training
+  topics: [Exposure, Mapping]
+  scope: Canada
+  access: Public
+  url: https://als.ca/news/research-update-august-2025/
+  note: The August 2025 update summarizes an air pollution study. Follow the original reference and compare how the investigators defined each pollutant and outcome.
+- title: ALS Geospatial Hub mapping contributors
+  kind: People
+  topics: [Care access, Mapping]
+  scope: Global
+  access: Public
+  url: https://als-geospatial-hub-nonprofit.hub.arcgis.com/pages/the-people
+  evidence_url: https://www.geoals.org/
+  note: Meet the Mappers introduces the volunteer contributors to GeoALS maps and stories, including the work of founder Pat Dolan. Check the credits on individual projects.
+- title: GIS Commons draft survey questions
+  kind: Questionnaires
+  topics: [Place history, Care access, Exposure]
+  scope: Global
+  access: Public
+  url: https://giscommons.boycedatascience.com/resources/questions/
+  note: Download 25 original unvalidated draft items for registry planning. Review the response options, repeat rules and timing with community members before use.
+- title: GIS Commons residential history lab
+  kind: Training
+  topics: [Place history, Exposure, Mapping]
+  scope: Global
+  access: Public
+  url: https://giscommons.boycedatascience.com/training/linkage/
+  note: Interactive exercise with synthetic data. Compare two ways to assign an air pollution estimate and see how missing addresses change the result. Includes two CSV files.

@@ -1,4 +1,39 @@
 {% extends "base.html" %}
 {% block announce %}
-<strong>Prototype only.</strong> This site is not finalized and does not represent the views of Esri or GeoALS.
+<strong>Independent prototype.</strong> GIS Commons does not represent ALS TDI, GeoALS or Esri.
+{% endblock %}
+{% block header %}
+<header class="md-header" data-md-component="header">
+  <div class="md-header__inner md-grid">
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Open navigation" role="button" tabindex="0">
+      {% include ".icons/material/menu.svg" %}
+    </label>
+    <a class="gc-brand" href="{{ nav.homepage.url | url }}" aria-label="GIS Commons home" data-md-component="logo">
+      <img src="{{ config.theme.logo | url }}" width="40" height="40" alt="">
+      <span>{{ config.site_name }}</span>
+    </a>
+    {% include "partials/tabs.html" %}
+    {% include "partials/palette.html" %}
+    {% include "partials/javascripts/palette.html" %}
+    <label class="md-header__button md-icon" for="__search" aria-label="Search site" role="button" tabindex="0">
+      {% include ".icons/material/magnify.svg" %}
+    </label>
+    {% include "partials/search.html" %}
+  </div>
+</header>
+{% endblock %}
+{% block footer %}
+<footer class="gc-footer">
+  <div class="md-grid">
+    <div class="gc-footer-links">
+      <a href="{{ nav.homepage.url | url }}">GIS Commons</a>
+      <a href="{{ 'about/' | url }}">About</a>
+      <a href="{{ 'governance/privacy/' | url }}">Location privacy</a>
+      <a href="{{ 'about/acknowledgements/' | url }}">Sources and credits</a>
+      <a href="{{ 'about/contribute/' | url }}">Suggest a resource</a>
+    </div>
+    <p>{{ config.copyright }}</p>
+    <p>Independent educational prototype. This site does not represent the views of ALS TDI, GeoALS, Esri or any other listed organization. Inclusion does not imply endorsement.</p>
+  </div>
+</footer>
 {% endblock %}

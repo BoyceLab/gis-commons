@@ -4,7 +4,7 @@ Open standards are maintained by working groups that welcome new contributors, i
 
 | Community | What to bring | How to take part |
 |---|---|---|
-| OHDSI GIS working group | A research question that needs geographic or environmental data joined to OMOP | Weekly meetings on Fridays at 10 a.m. Eastern; propose a use case as a GitHub issue. [Get started](https://ohdsi.github.io/GIS/get-started.html) |
+| OHDSI GIS working group | A research question that needs geographic or environmental data joined to OMOP | Check the meeting schedule or propose a use case. [Get started](https://ohdsi.github.io/GIS/get-started.html) |
 | ECTO | A request for a new exposure class or a route or medium variant | Open an issue on the [ECTO tracker](https://github.com/EnvironmentOntology/environmental-exposure-ontology/issues) |
 | ENVO | A missing environmental feature, material or process | Open an issue on the [ENVO tracker](https://github.com/EnvironmentOntology/envo/issues) |
 | Mondo | Disease term requests and mapping corrections | [Mondo tracker](https://github.com/monarch-initiative/mondo/issues) |
