@@ -1,40 +1,34 @@
-# Work with our experts
+# Project roles {#work-with-our-experts}
 
-Bring us a question, a data challenge or a story that needs a clearer way to reach people. A project can involve advice, a jointly developed product, a defined service, training or a longer research partnership.
+Start with a deliverable small enough to review. A pilot can reveal whether the source data, skills and time available fit the research question.
 
 ## Expertise and project ideas
 
-| Area | Examples of work | A useful first deliverable |
+| Question | Useful expertise | A first deliverable |
 |---|---|---|
-| GIS and environmental epidemiology | Residential histories, environmental linkage, access to care, spatial study design and interpretation | A study design and data feasibility plan |
-| Real world evidence and electronic health records | Cohort definitions, record completeness, longitudinal histories, data dictionaries and registry linkage | A cohort specification and data quality assessment |
-| AI and informatics | Reviewing AI extraction from narratives, terminology mapping, human review workflows and validation | An evaluation plan with error categories and a reviewed example set |
-| Data visualization | Dashboards, figures, interactive explanations and accessible summaries | A prototype matched to a defined audience |
-| Web design for research and advocacy | Resource hubs, educational tools, project websites and accessible navigation | A content plan and working prototype |
-| StoryMaps and storytelling | Story planning, writing, media selection, interactive design and publication support | A storyboard or a completed story, depending on scope |
-| Training and mentoring | Workshops, short courses, office hours and train-the-trainer sessions | Learning objectives, an agenda and a practice exercise |
+| Which ALS clinics are within a modeled hour of travel? | Routing, clinic operations and lived experience | A test map with clinic inclusion rules and travel assumptions |
+| Can a registry support an exposure study? | Environmental epidemiology and registry design | A count of matched, missing and overlapping residence periods |
+| Do electronic health records and surveys describe the same event? | Clinical informatics and real world evidence | A crosswalk separating symptom onset, diagnosis and first recorded visit |
+| Can software extract moves from narrative histories? | Text analysis and independent human review | An error log comparing extracted dates and locations with manually reviewed synthetic examples |
+| Can readers use a map without a mouse? | Accessible design and assistive technology | A keyboard test and equivalent table of results |
 
-For research involving sensitive information, define data access, agreements and review requirements before transferring records. AI-assisted findings require validation against source material; a generated summary is not a verified research result.
+For studies involving sensitive records, identify who can access each source and where linkage takes place. Begin testing with synthetic records. See [location privacy](../governance/privacy.md).
 
 ## Tell a story with StoryMaps
 
-A StoryMap is an interactive web narrative that can bring together text, photographs, video, audio, charts and other media. Maps can be embedded when they help explain the story; a story does not have to center on a map. Esri's [ArcGIS StoryMaps overview](https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/overview) shows the format, and our [StoryMaps gallery](../maps/storymaps.md) includes ALS examples.
+A story about reaching ALS care might open with a travel question, compare two clinic scenarios and end with the services a traveler would still need to verify. Browse the [story gallery](../maps/storymaps.md) for examples.
 
-We can advise your organization or help create the story with you. Examples include an organization's history, a person's experience shared with permission, barriers to care, a research project, a community initiative or a public explanation of findings.
+### Divide the work {#ways-we-can-help}
 
-### Ways we can help
-
-- **Story consultation:** clarify the audience, purpose, key message and the material you already have.
-- **Storyboard and editorial support:** organize the sequence, write or refine the narrative, and identify where media or interaction adds useful context.
-- **Story creation:** assemble the agreed text, maps, images and media into an interactive page, including source credits and accessibility checks.
-- **Review and training:** review an existing story or teach your team to build and maintain one.
+- A researcher checks the population, dates and denominator.
+- A mapper documents boundaries, routing assumptions and data sources.
+- A community reviewer flags confusing wording or missing barriers.
+- An editor checks captions, text alternatives and permissions for personal material.
 
 ### What to bring
 
-Describe the audience, what you want readers to understand or do, the deadline and budget range, and the material available. For stories about people, identify the permissions needed for names, quotations, images, audio and video. Agree on who owns the content, which account hosts the story, review responsibilities and maintenance after publication.
-
-Possible deliverables are an outline, a storyboard, a draft for review, a published story under an agreed hosting arrangement and a short maintenance guide. Publication and any public use of a person's story require their separate permission or another approved basis; research participation alone is not permission to publish an identifiable story.
+List the audience, intended use, available materials, next review date and maintenance contact. Clarify permissions for each personal story or image separately from research participation.
 
 ## Choose an arrangement
 
-Use the [project and grant toolkit](../grants/index.md) for consulting, services, subawards and training. The [training menu](../grants/training.md) includes StoryMaps, GIS, data standards and environmental linkage. Contact [Danielle Boyce](mailto:danielle@boycedatascience.com) to discuss a scope and the available expertise.
+Compare [partnership options](../grants/index.md#project-arrangements) and [workshop formats](../grants/training.md#formats). For a first discussion, identify [partner], [task], [time estimate], [reviewer] and [first output].

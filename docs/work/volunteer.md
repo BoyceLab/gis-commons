@@ -1,40 +1,30 @@
-# Volunteer with GeOALS
+# Volunteer ideas {#volunteer-with-geoals}
 
-You do not need to code or be a GIS specialist to contribute. People living with ALS, caregivers, bereaved loved ones, students and professionals bring different kinds of knowledge. We can begin with a bounded task and a clear point of contact.
+These sample assignments can help a team design a volunteer role. Each uses public information or clearly labeled synthetic examples. Time estimates are illustrative.
 
 ## Find a role
 
-The time ranges below are examples for planning, not minimum commitments.
-
-| Role | A first task | Helpful experience | Example time |
-|---|---|---|---|
-| Community reviewer | Review one page or a fictional map exercise for clarity and emotional tone | Lived experience, caregiving or community knowledge | 30–60 minutes |
-| Resource researcher | Check a short list of public links and record source dates | Careful reading and source checking | 1–2 hours |
-| Story contributor or editor | Outline a story, review a paragraph or help identify media permissions | Writing, editing or storytelling | 1–3 hours |
-| Accessibility reviewer | Test keyboard navigation, labels, contrast or assistive technology use | Accessibility experience or lived expertise | 1–3 hours |
-| Mapper or analyst | Prepare a documented example using public or synthetic data | GIS, statistics or environmental methods | 2–4 hours per week |
-| Data and informatics contributor | Review a dictionary, terminology mapping or reproducibility guide | EHR, real world evidence, coding or standards | A defined small project |
-| AI evaluation contributor | Check extracted statements against a synthetic or approved source set | Research methods, informatics or subject knowledge | A defined review batch |
-| Designer or developer | Improve a page, chart, accessible form or demo interaction | Web, visual or interaction design | A defined feature |
-| Trainer or mentor | Teach a session, review an exercise or support a student | Subject expertise and teaching interest | Preparation plus a session |
-| Outreach connector | Share the public resource or make an introduction with permission | Community, clinical, research or nonprofit connections | 30–60 minutes |
+| Role | First assignment | Estimated time |
+|---|---|---|
+| Community reviewer | Flag confusing language in one ALS clinic map caption and suggest a revision | 20 minutes |
+| Resource reviewer | Check five public links and record the title, publisher and date for each | 30 minutes |
+| Accessibility tester | Try one map with keyboard controls and compare its text alternative | 30 minutes |
+| Story editor | Match a short story’s claims to its cited sources and flag missing credits | 45 minutes |
+| Informatics reviewer | Compare two synthetic records for conflicting residence dates or missing units | 45 minutes |
+| Mapping contributor | Reproduce a map from a public data set and document each step | 2 hours |
+| Teaching assistant | Test a [synthetic training exercise](../grants/training.md#example-project-idea) and note where instructions need clarification | 30 minutes |
 
 ## How volunteering works
 
-1. **Introduce yourself.** Email [Danielle Boyce](mailto:danielle@boycedatascience.com) with your interests, skills, availability and any access needs. A CV is optional.
-2. **Agree on a first task.** Define the purpose, output, time estimate, reviewer and a reasonable completion date.
-3. **Use appropriate materials.** Most volunteer tasks can use public or synthetic information. Access to restricted study data requires a separately approved role, training, agreements and the minimum necessary permissions.
-4. **Review together.** A designated reviewer checks accuracy, accessibility and permissions before anything is published.
-5. **Choose what comes next.** Continue, try another task or stop. A small contribution is useful on its own.
+1. Agree with [partner] on one question, the task, a reviewer and a stopping point.
+2. Identify the public source or synthetic materials to use. Keep participant recruitment and access to private records outside these tasks.
+3. Record findings in a short format such as [page], [issue], [suggestion] and [source].
+4. Ask the reviewer to document the outcome and any unresolved concerns.
 
-## Participation that respects people's circumstances
+## Respect contributors’ circumstances {#participation-that-respects-peoples-circumstances}
 
-Tasks can be asynchronous, broken into shorter sessions or completed with communication support. Bereaved contributors can pause without explaining why. We do not ask volunteers to disclose their own medical history or a loved one's history to qualify.
+Provide options for asynchronous work, shorter sessions, communication support and breaks. Avoid asking contributors to share personal health histories. Discuss recognition, expenses and whether the work calls for a paid role before starting.
 
-Discuss acknowledgment, authorship criteria, expenses and any compensated role before work begins. Authorship depends on the contribution and the publication's requirements. A research participant advisory role, a paid consulting role and a volunteer task should each have clear expectations; do not assume they are interchangeable.
+## A first exercise {#not-sure-where-to-start}
 
-Volunteers should not independently recruit research participants, obtain consent, access identifiers or contact families using study information. Those activities require assignment and training under an approved study process.
-
-## Not sure where to start
-
-Try one of these: review the [GIS introduction](../start/gis-basics.md), suggest an addition to the [StoryMaps gallery](../maps/storymaps.md), or share a talking point from the [awareness toolkit](awareness.md).
+Read the [GIS introduction](../start/gis-basics.md). Choose one term that a new reader might struggle with. Write a simpler explanation and test it against a [map story](../maps/storymaps.md).
