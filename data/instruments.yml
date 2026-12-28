@@ -5,7 +5,7 @@
   access: Public
   url: https://www.reginfo.gov/public/do/PRAViewIC?icID=257948&ref_nbr=202605-0923-001
   evidence_url: https://www.atsdr.cdc.gov/als/hcp/aboutalsregistryresearchapplicationinfo/episurveydatarequest.html
-  note: Open the Appendix E Word file for the 2026 survey wording, including residence history in section 5.4 and pesticide questions. Researchers must apply separately for participant data.
+  note: On Reginfo.gov, open the Appendix E Word document under Instrument File. See E1 for screening, E4 for lifestyle and E5 for environmental factors, including residence history in section 5.4.
 
 - title: University of Michigan ALS residential exposure survey
   kind: Questionnaires
