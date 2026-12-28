@@ -1,0 +1,25 @@
+Table,Field,Definition,Type or values,Source or rule
+All,origin_id,Code for one starting location at a defined point in time,Text ID,Use a project code and keep the address and crosswalk separate.
+All,scenario_id,Defined service and routing scenario for this observation,Text ID,From worksheet. Attach after processing one matrix per file.
+Modeled access,result,Status of comparison among eligible destinations,ok | incomplete | unreachable | no_eligible,Route script. Keep all statuses in counts of coverage.
+Modeled access,clinic_id,Fastest eligible destination,Text ID,Route script. Leave blank unless result is ok.
+Modeled access,route_seconds,Modeled one-way duration before rounding,Nonnegative seconds,Route script. Use this value for thresholds.
+Modeled access,route_meters,Network distance along the selected route,Nonnegative meters,Route script. Keep the distance paired with route_seconds.
+Modeled access,drive_minutes,Displayed one-way travel time,Minutes,Route seconds divided by 60. Display to two decimal places.
+Modeled access,drive_miles,Displayed one-way road distance,Miles,Route meters divided by 1609.344. Display to two decimal places.
+Modeled access,minute_band,Travel time group,0_to_30 | over_30_to_60 | over_60_to_90 | over_90,Use original seconds. Include each upper boundary in its band.
+Reported experience,reference_period,Period and type of care used in C1 through C4,Study-defined period and service,Use the same period and service across the four questions.
+Reported experience,care_needed,Needed an appointment in this period,yes | no,C1. Ask C2 and C4 when yes even if there was no appointment.
+Reported experience,visit_mode,How the most recent appointment took place,in_person | video | telephone | other | no_visit,C2. Record no_visit explicitly when an appointment did not happen.
+Reported experience,reported_minutes,Reported one-way time to the visit including transfers,Nonnegative minutes,C3. Ask only for an in-person visit. Never impute zero for a missed or remote visit.
+Reported experience,delayed_or_missed,Travel delayed or prevented a visit during the period,yes | no,C4. A person may have attended one visit and missed another.
+Reported experience,attended_clinic_id,Actual destination if known,Text ID,Optional separate source. Do not infer from the fastest clinic or from C1 through C4.
+Reported experience,attended_route_seconds,Modeled time for the reported origin and clinic on the visit date,Nonnegative seconds,Optional separate calculation using the observed trip endpoints. Keep separate from reported_minutes.
+Reported experience,missing_reason,Companion field for each unanswered item,unknown | declined | not_asked | skipped_by_design,Append _missing_reason to each relevant field name. Leave the original value blank.
+Area measures,measure_id,Name and field of an area measure,Text,One record per measure and release. Distinguish overall ranks from domains.
+Area measures,release,Data release and years represented,Text,Record source version and underlying survey years.
+Area measures,geography,Geographic unit and boundary year,Text,For example a census tract for SVI or a block group for ADI. Keep linkage keys restricted.
+Area measures,comparison_population,Reference population used to rank areas,Text,Distinguish national ranks from within-state ranks.
+Area measures,scale,Units and direction of the measure,Text,Record range and whether higher values indicate more disadvantage.
+Area measures,value,Area estimate or rank in its original units,Number or category,Retain source precision and keep missing or suppressed values blank.
+Area measures,missing_reason,Reason no area value is available,Text,Preserve source suppression codes separately. Distinguish an unmatched geography from a missing estimate.

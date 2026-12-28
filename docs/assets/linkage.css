@@ -97,3 +97,20 @@
   .gc-lab fieldset { display: none; }
   .gc-lab [data-strip] span { color: #111; background: none; border: 1px solid #777; }
 }
+
+/* Fictional travel network. The table provides the same info without color or graphics. */
+.access-lab .access-map svg {display:block;width:100%;border-radius:.45rem}
+.access-lab .access-map small {display:block;opacity:1;margin:.4rem 0 .75rem;color:var(--gc-muted);font-size:.69rem}
+.access-lab fieldset {display:flex;flex-wrap:wrap;gap:0 1.2rem;align-items:center}
+.access-lab fieldset button {margin:0}
+.access-lab .fastest {background:var(--gc-surface);color:var(--gc-accent)}
+.access-lab .fastest th {font-weight:700}
+.access-lab [data-answer=why] {margin-bottom:.5rem}
+.access-lab .gc-lab-matches th {overflow-wrap:normal}
+@media(max-width:36rem) {
+  .access-lab fieldset {display:block}
+  .access-lab svg text {font-size:24px}
+  .access-lab fieldset button {margin-top:.4rem}
+  .access-lab .gc-lab-matches {font-size:.68rem}
+}
+@media print {.access-lab button,.access-lab fieldset {display:none}}

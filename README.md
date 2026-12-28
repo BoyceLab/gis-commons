@@ -16,7 +16,8 @@ The site starts with health geography, then uses ALS and other neurodegenerative
 | Maps, StoryMaps and videos | `docs/maps/`, `data/videos.yml`, `scripts/generate.py` |
 | Research methods, data sources and privacy | `docs/environment/`, `docs/standards/`, `docs/governance/` |
 | Collaboration and proposal examples | `docs/work/`, `docs/grants/` |
-| Training and synthetic exercise | `docs/start/learning-paths.md`, `docs/esri/`, `docs/training/`, `docs/assets/linkage.*` |
+| Travel methods, social indices and synthetic routes | `docs/environment/clinic-travel.md`, `docs/resources/indices.md`, `docs/training/clinic-access.md`, `docs/training/clinic-routes.py`, `docs/assets/clinic-access.js` |
+| Training and synthetic exercises | `docs/start/learning-paths.md`, `docs/esri/`, `docs/training/`, `docs/assets/linkage.*` |
 | Navigation and shared presentation | `mkdocs.yml`, `overrides/main.html`, `docs/assets/` |
 
 ## Maintain My Places
@@ -39,7 +40,7 @@ To add or remove an entry, edit one YAML list. Use `data/teams.yml` for research
 ```
 
 - Choose a kind from People, Programs, Data sets, Questionnaires, Tools or Training.
-- Choose topics from ALS surveillance, Care access, Exposure, Mapping, Place history, Registries or Standards.
+- Choose topics from ALS surveillance, Care access, Exposure, Mapping, Place history, Registries, Social determinants of health or Standards.
 - Use Public, Registration, Application, Contact or Varies for access to the described material. A public overview does not imply open participant data.
 - Check the provider's source. Include the optional `evidence_url` if a second page documents the fields or methods. A list of study sites alone cannot establish collection of residential histories.
 - Keep draft questions and synthetic data explicitly labeled. Use only public professional references for people. Avoid ranking or recommending organizations.
@@ -53,6 +54,7 @@ python -m pip install -r requirements.txt
 python scripts/generate.py
 python -m mkdocs build --strict
 python scripts/check_site.py
+python scripts/test_clinic_routes.py
 python -m mkdocs serve
 ```
 

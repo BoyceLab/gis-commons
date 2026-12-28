@@ -17,7 +17,7 @@ Try it in [My Places](../my-places/index.md). Follow Morgan from home to a repai
 
 ## Patterns of Care in the U.S.
 
-Pat Dolan examines access to ALS care through clinic locations, travel time and barriers such as transportation and internet access. The story also introduces the ALS Clinic Advisor and perspectives from people living with ALS and caregivers.
+Pat Dolan compares travel to ALS clinics, VA ALS clinics and sites in the HEALEY ALS Platform Trial. The maps also explore vehicle availability and internet access. The story also introduces the ALS Clinic Advisor and perspectives from people living with ALS and caregivers.
 
 <p class="story-credit">By Pat Dolan · ALS Geospatial Hub</p>
 
@@ -28,7 +28,7 @@ Pat Dolan examines access to ALS care through clinic locations, travel time and 
 <iframe title="Patterns of Care in the U.S. by Pat Dolan" src="https://storymaps.arcgis.com/stories/489d8da2358940818d3019b09e777155" loading="lazy" allowfullscreen></iframe>
 </details>
 
-How do clinic locations, travel time and everyday barriers together affect access? Check the dates and geographic coverage of each map before using a finding in a presentation or proposal.
+How do clinic locations, travel time and everyday barriers together affect access? Compare the [GeoALS and ALS TDI drive-time example](../environment/clinic-travel.md) with [neighborhood measures](../resources/indices.md). Check the dates and coverage of each map.
 
 ## The Advocate
 

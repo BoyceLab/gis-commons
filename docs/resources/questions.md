@@ -64,7 +64,8 @@ Replace **[period]** with specific dates and **[clinic type]** with the service 
     - **A5** What products or materials did you use for this activity, if any?
 
 ??? abstract "Travel to care"
-    If C1 is yes, ask C2 and C4 even when no visit took place. Ask C3 only for a visit at the clinic.
+    <span id="travel-to-care"></span>
+    If C1 is yes, ask C2 and C4 even when no visit took place. Ask C3 only for a visit at the clinic. Compare reported time with the [modeled route to that clinic](../environment/clinic-travel.md). [Download the example field dictionary (CSV)](../environment/clinic-travel-fields.csv){ download="clinic-travel-fields.csv" }.
 
     - **C1** During [period], did you need an appointment with [clinic type]?
     - **C2** How did you attend your most recent appointment with [clinic type] during [period]?

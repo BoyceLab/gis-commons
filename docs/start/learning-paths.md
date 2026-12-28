@@ -18,6 +18,8 @@ The goal is to use existing maps with confidence and to bring one to a conversat
 
 ## Clinic teams and care organizations
 
+[Try the clinic travel lab](../training/clinic-access.md) with synthetic data. Change referral rules, close a bridge and calculate which clinic is fastest to reach. [Record your method](../environment/clinic-travel.md) and choose [measures of transportation access or deprivation](../resources/indices.md).
+
 The goal is to understand a clinic's catchment and how it compares with need.
 
 - Explore the [ALS Clinic Advisor Locator and Dashboard](../maps/tools.md#als-clinic-advisor).

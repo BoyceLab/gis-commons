@@ -45,8 +45,8 @@ Coordinates only mean something relative to a coordinate reference system. Latit
 
 - **Buffer:** the area within a set distance of a feature, such as everything within 3 km of a site.
 - **Overlay:** combining layers to find where conditions coincide.
-- **Proximity and drive time:** distance or travel time from each person to the nearest service, measured along roads.
-- **Service area:** the region reachable from a facility within a travel time, as in the GeoALS 90-minute clinic maps.
+- **Proximity and drive time.** The nearest service by straight-line distance may take longer to reach by road. [Try closing a bridge](../training/clinic-access.md) to see how the fastest trip changes.
+- **Service area.** For clinic access, map the places from which people can reach a clinic within a set time. Specify the direction of travel. See the [GeoALS and ALS TDI example](../environment/clinic-travel.md).
 - **Aggregation:** counting or averaging points within areas, such as registry participants per district.
 - **Hot spot analysis:** statistical tests for whether high or low values cluster more than chance would produce.
 

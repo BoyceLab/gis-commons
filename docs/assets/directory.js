@@ -14,6 +14,7 @@
   function matches(text, term) {
     // Short acronyms need word boundaries: "GIS" also occurs inside "registries".
     if (term === 'gis') return /\b(gis|arcgis|qgis|postgis|mapping)\b/.test(text);
+    if (term === 'sdoh') return text.includes('social determinants of health') || text.split(' ').includes('sdoh');
     if (term.length === 3) return text.split(' ').includes(term);
     return text.includes(term);
   }

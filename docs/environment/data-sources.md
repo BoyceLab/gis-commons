@@ -4,6 +4,11 @@
 
 Choose a source that matches the chemical, route, place and period in the research question. The links below are entry points, not a claim of complete national or historical coverage. Record the data product, release, years, geographic unit, units of measurement and processing method used in each analysis.
 
+## Access to care and social conditions
+
+- [Select a neighborhood measure](../resources/indices.md) for social vulnerability, area deprivation, rurality, transportation or internet access. Check the geographic unit and the population used to calculate the rank.
+- [Measure distance and travel time to a clinic](clinic-travel.md) and keep the modeled route separate from a reported trip.
+
 ## Air and industrial sources {#air}
 
 | Source | What it provides | Use and limitation |

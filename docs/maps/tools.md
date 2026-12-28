@@ -5,6 +5,7 @@ Choose a map based on what you need to find. Directories differ in coverage, eli
 | I want to… | Where to look |
 |---|---|
 | Find a clinic | [ALS Association Center and Clinic Locator](https://www.als.org/local-support/certified-centers-clinics/locator) or [GeoALS Clinic Advisor](#als-clinic-advisor) |
+| Estimate travel to care | [Calculate clinic drive time and distance](../environment/clinic-travel.md) or [try a synthetic example](../training/clinic-access.md) |
 | Find a local organization | [International Alliance of ALS/MND Associations](https://www.als-mnd.org/find-als-mnd-association/?mtype=member) |
 | Look for research locations | [ALS TDI Trial Navigator map](https://www.als.net/als-trial-navigator/map/) or [ALL ALS study sites](https://www.all-als.org/studies/) |
 | Prepare for a legislative meeting | [Glen Rouse ALS Legislative Viewer](#glen-rouse-als-legislative-viewer) |

@@ -67,7 +67,7 @@ Explore a fictional timeline or document your own residential history. **My Plac
 
 ### [What can a map tell us?](start/field.md)
 
-Start with [who gets ALS and who gets counted](start/who-gets-als.md). Learn how diagnosis, reporting and enrollment shape a map.
+Explore [who gets ALS and who gets counted](start/who-gets-als.md), then see how [clinic travel times](environment/clinic-travel.md) and [neighborhood conditions](resources/indices.md) can shape access to care.
 
 [Explore maps and stories](maps/tools.md)
 

@@ -38,7 +38,7 @@ For year-only answers, store the year and precision. If the analysis assigns a s
 3. **Intersect the dates.** Keep only days shared by the residence, study window and layer. Prevent duplicate days. Keep separate counts for missing address, failed geographic match and missing layer value.
 4. **Report coverage with the result.** Multiply each assigned concentration by matched days, sum and divide by matched days. Report the fraction of eligible days represented. Leave the result missing when no days match.
 
-An area-level air estimate describes outdoor conditions. It cannot show how much someone inhaled. For a neighborhood measure such as the [Social Vulnerability Index](https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html), record release year and ranking population. Interpret it as an area characteristic. Avoid treating a change in percentile across releases as a direct change in a household.
+An area-level air estimate describes outdoor conditions. It cannot show how much someone inhaled. For a neighborhood measure such as the [Social Vulnerability Index](https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html), record release year and ranking population. Interpret it as an area characteristic. Avoid treating a change in percentile across releases as a direct change in a household. [Compare SVI, ADI and other area measures](../resources/indices.md) and [estimate one-way travel to care](clinic-travel.md).
 
 ## Make the analysis reproducible
 

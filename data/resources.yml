@@ -6,8 +6,8 @@
   scope: United States
   access: Public
   url: https://aqs.epa.gov/aqsweb/airdata/download_files.html
-  note: Download daily summaries by pollutant and monitoring station. Check how far the nearest monitor
-    is from each area and which dates it covers.
+  note: Download daily summaries by pollutant and monitoring station. Check the distance to the nearest
+    monitor and which dates it covers.
 - title: Air quality downscaler predictions, US EPA
   kind: Data sets
   topics:
@@ -21,19 +21,15 @@
     model version before linking a residential history.
 - title: CDC/ATSDR Social Vulnerability Index (SVI)
   kind: Data sets
-  topics:
-  - Mapping
-  - Care access
+  topics: [Mapping, Care access, Social determinants of health]
   scope: United States
   access: Public
   url: https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html
-  note: Download area rankings and definitions. Choose a reference population and release year. A tract
-    rank describes neighborhood context and cannot establish individual circumstances.
+  evidence_url: https://www.atsdr.cdc.gov/place-health/media/pdfs/2024/10/SVI2022Documentation.pdf
+  note: Compare social vulnerability across tracts or counties. Record the year, geography and ranking population. The 2022 documentation explains housing and transportation measures, percentile ranks and missing values.
 - title: CDC PLACES
   kind: Data sets
-  topics:
-  - Mapping
-  - Care access
+  topics: [Mapping, Care access, Social determinants of health]
   scope: United States
   access: Public
   url: https://www.cdc.gov/places/about/index.html
@@ -205,10 +201,7 @@
     in R.
 - title: OHDSI GIS working group
   kind: Programs
-  topics:
-  - Mapping
-  - Standards
-  - Exposure
+  topics: [Mapping, Standards, Exposure, Social determinants of health]
   scope: Global
   access: Public
   url: https://ohdsi.github.io/GIS/
@@ -418,3 +411,114 @@
   access: Public
   url: https://giscommons.boycedatascience.com/start/who-gets-als/
   note: Compare incidence, prevalence and registry participation by age, sex, race, ethnicity and geography. Try a synthetic case ascertainment example and check state reporting sources.
+- title: American Community Survey (ACS) vehicle availability and internet access
+  kind: Data sets
+  topics: [Care access, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://api.census.gov/data/2024/acs/acs5/groups/B08201.html
+  evidence_url: https://api.census.gov/data/2024/acs/acs5/groups/B28002.html
+  note: Use Census tables B08201 and B28002 to estimate the shares of households without a vehicle or without internet access. Retain margins of error.
+- title: Area Deprivation Index (ADI), University of Wisconsin
+  kind: Data sets
+  topics: [Mapping, Social determinants of health]
+  scope: United States
+  access: Registration
+  url: https://www.neighborhoodatlas.medicine.wisc.edu/faq
+  evidence_url: https://www.neighborhoodatlas.medicine.wisc.edu/changelog
+  note: Compare neighborhood disadvantage by census block group. Distinguish national percentiles from state deciles. Methods are public. Downloads require an account.
+- title: Canadian Index of Multiple Deprivation (CIMD), Statistics Canada
+  kind: Data sets
+  topics: [Mapping, Social determinants of health]
+  scope: Canada
+  access: Public
+  url: https://www150.statcan.gc.ca/n1/pub/45-20-0001/452000012023002-eng.htm
+  note: Find scores and quintiles for four dimensions of deprivation by dissemination area. Record the dimension and comparison population used.
+- title: English Index of Multiple Deprivation (IMD)
+  kind: Data sets
+  topics: [Mapping, Social determinants of health]
+  scope: England, United Kingdom
+  access: Public
+  url: https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025
+  note: Compare small areas in England using the 2025 release. Rank 1 indicates the greatest deprivation. Use the documentation to interpret each domain.
+- title: Frontier and Remote Area (FAR) codes, USDA
+  kind: Data sets
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://ers.usda.gov/data-products/frontier-and-remote-area-codes
+  evidence_url: https://www.ers.usda.gov/data-products/frontier-and-remote-area-codes/descriptions-and-maps
+  note: Identify remote areas by driving time to urban centers of different sizes. Check the four nested levels and calculate travel time to individual clinics separately.
+- title: Health Professional Shortage Areas (HPSAs), HRSA
+  kind: Data sets
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://data.hrsa.gov/topics/health-workforce/shortage-areas
+  evidence_url: https://bhw.hrsa.gov/workforce-shortage-areas/shortage-designation
+  note: Look up workforce shortages for primary care, dental care and mental health. Distinguish geographic, population and facility designations. Verify neurology services directly.
+- title: Rural-Urban Commuting Area (RUCA) codes, USDA
+  kind: Data sets
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes
+  note: Describe rurality using urbanization and commuting patterns. Select the correct geographic product and document any grouping of codes.
+- title: Social Deprivation Index (SDI), Robert Graham Center
+  kind: Data sets
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://www.graham-center.org/evidence-based-research/featured-work/social-deprivation-index
+  note: Compare social conditions including income, housing and vehicle access. Select the correct file for a tract, county, ZIP Code Tabulation Area or primary care service area.
+- title: ArcGIS Pro travel time tutorial, Esri
+  kind: Training
+  topics: [Care access, Mapping]
+  scope: Global
+  access: Public
+  url: https://doc.esri.com/en/arcgis-pro/latest/help/analysis/networks/od-cost-matrix-tutorial.html
+  evidence_url: https://doc.esri.com/en/arcgis-pro/latest/tool-reference/network-analyst/make-od-cost-matrix-analysis-layer.html
+  note: Use an origin-destination cost matrix to calculate driving time to hospitals. The guide is public. Check licensing and routing credits before running an analysis.
+- title: Clinic distance and drive time methods worksheet
+  kind: Training
+  topics: [Care access, Place history, Mapping, Social determinants of health]
+  scope: Global
+  access: Public
+  url: https://giscommons.boycedatascience.com/environment/clinic-travel/
+  note: Calculate one-way travel time, record distance along the same route and ask about missed visits. Download an editable worksheet with a synthetic example.
+- title: Clinic travel lab with synthetic routes
+  kind: Training
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: Global
+  access: Public
+  url: https://giscommons.boycedatascience.com/training/clinic-access/
+  note: Close a bridge or change referral rules. Compare travel time and distance, download a synthetic route matrix and reproduce the calculation with Python.
+- title: GeoALS and ALS TDI clinic drive times for the ARC cohort
+  kind: Training
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://alstdi.github.io/ALS-RWE/risk-factors-vs-population/
+  note: Explore draft maps of estimated travel to ALS clinics for the ALS Research Collaborative. Compare modeled drive times with the neighborhood context of the study cohort.
+- title: Neighborhood indices and access to care
+  kind: Training
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States, Canada and England
+  access: Public
+  url: https://giscommons.boycedatascience.com/resources/indices/
+  note: Compare SVI, ADI and SDI, rurality, vehicle availability and internet access. Choose the geographic unit and year for each measure. Interpret area ranks separately from personal experience.
+- title: Open Source Routing Machine (OSRM)
+  kind: Tools
+  topics: [Care access, Mapping]
+  scope: Global
+  access: Public
+  url: https://project-osrm.org/docs/v26.6.1/http#table-service
+  evidence_url: https://github.com/Project-OSRM/osrm-backend
+  note: Calculate a matrix of route durations and distances on a local road network. Keep identifiable locations out of public routing services.
+- title: Patterns of Care in the U.S.
+  kind: Training
+  topics: [Care access, Mapping, Social determinants of health]
+  scope: United States
+  access: Public
+  url: https://storymaps.arcgis.com/stories/489d8da2358940818d3019b09e777155
+  note: Compare 90-minute drive times to ALS clinics, VA ALS clinics and HEALEY ALS Platform Trial sites. Explore vehicle access and other travel barriers. Verify current services separately.

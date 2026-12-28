@@ -29,7 +29,7 @@ theme:
 extra:
   generator: false
 extra_css: [assets/extra.css, assets/linkage.css]
-extra_javascript: [assets/extra.js, assets/directory.js, assets/linkage.js]
+extra_javascript: [assets/extra.js, assets/directory.js, assets/linkage.js, assets/clinic-access.js]
 hooks: [scripts/directory.py, scripts/my_places.py]
 markdown_extensions:
   - pymdownx.emoji:
@@ -65,6 +65,7 @@ nav:
       - Approaching participants: resources/approaching-participants.md
       - Question bank downloads: resources/questions.md
       - Data source guide: environment/data-sources.md
+      - Neighborhood indices: resources/indices.md
       - Standards communities: standards/communities.md
   - Maps & stories:
       - Public maps: maps/tools.md
@@ -73,6 +74,7 @@ nav:
       - Crediting maps: esri/credits.md
   - Research:
       - Study design: environment/overview.md
+      - Clinic distance and travel time: environment/clinic-travel.md
       - Residential history and EHRs: environment/linkage.md
       - Exposure examples: environment/examples.md
       - OMOP and other standards: standards/overview.md
@@ -92,5 +94,6 @@ nav:
   - Training:
       - Learning paths: start/learning-paths.md
       - Residential history lab: training/linkage.md
+      - Clinic travel lab: training/clinic-access.md
       - ArcGIS tools and training: esri/tools.md
       - Plan a workshop: grants/training.md

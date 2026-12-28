@@ -11,7 +11,7 @@ A **geographic information system (GIS)** brings together information about plac
 | Question | What to compare | What to check first |
 |---|---|---|
 | [Who gets ALS?](who-gets-als.md) | New diagnoses and the share of people living with ALS by age, sex, race, ethnicity, place and year | How did researchers find cases? Who might be missing from the count? |
-| Can people reach care? | Travel time, available services and transportation | Does the nearest clinic offer the service? Is it accepting referrals? |
+| [Can people reach care?](../environment/clinic-travel.md) | Travel time, available services and [neighborhood conditions](../resources/indices.md) | Does the nearest clinic offer the service? Is it accepting referrals? |
 | Who takes part in research? | Enrollment and a population eligible for the study | A gap on the map might reflect recruitment, language, distance or internet access. |
 | What was in the environment? | Homes, jobs and time periods alongside air, water or land records | A nearby water body might never have supplied a household's drinking water. |
 | How do health outcomes vary? | Counts or rates over a defined area and period | Use a suitable denominator. Check how cases were identified and whether small numbers could reveal individuals. |
