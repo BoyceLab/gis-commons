@@ -40,6 +40,23 @@
   evidence_url: https://www.mass.gov/how-to/report-cases-of-als-to-the-ma-als-registry
   note: Review statewide surveillance and environmental research. Massachusetts requires annual reporting from neurologists, hospitals and neurology clinics. The public reports summarize findings and protect individual records.
 
+- title: ALS Therapy Development Institute (ALS TDI)
+  kind: Programs
+  topics: [Exposure, Registries]
+  scope: United States
+  access: Public
+  url: https://www.als.net/
+  note: ALS TDI is a nonprofit biotech in Watertown, Massachusetts, focused on discovering and developing treatments for ALS. Its research programs include the ALS Research Collaborative (ARC) Study.
+
+- title: ALS Research Collaborative (ARC) Study, ALS TDI
+  kind: Programs
+  topics: [Place history, Exposure, Registries]
+  scope: Global
+  access: Public
+  url: https://www.als.net/arc/
+  evidence_url: https://www.als.net/news/arc-faq/
+  note: The ALS Therapy Development Institute’s natural history study follows participants over time. Surveys ask about geography, occupation and lifestyle. The public study page explains eligibility and enrollment.
+
 - title: ALS Research Collaborative (ARC) Data Commons, ALS TDI
   kind: Data sets
   topics: [Place history, Exposure, Registries]
@@ -47,7 +64,7 @@
   access: Application
   url: https://www.als.net/arc/data-commons/
   evidence_url: https://www.als.net/news/arc-faq/
-  note: ARC surveys cover geography, occupation and lifestyle alongside longitudinal ALS measures. Request access from the ALS Therapy Development Institute and confirm which geographic details and dates researchers can use.
+  note: Researchers can apply to the ALS Therapy Development Institute for access to ARC study data. Confirm which geographic fields, dates and levels of detail are available for your analysis.
 
 - title: Target ALS Data Engine, Global Natural History Study
   kind: Data sets
