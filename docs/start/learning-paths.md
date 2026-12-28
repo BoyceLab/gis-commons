@@ -31,6 +31,7 @@ The goal is to design a study with a geographic component and to know what to as
 
 - Read [GIS in plain language](gis-basics.md) and the [glossary](glossary.md).
 - [Plan a linkage between residential histories and health records](../environment/linkage.md).
+- [Compare who develops ALS with who gets counted](who-gets-als.md). Try the two-county example before interpreting a map of diagnoses.
 - Watch [Mapping the CDC National ALS Registry](../maps/videos.md#v-1vZd74qdI68) as a worked example of registry data placed on a map.
 - Work through Esri's free health tutorials, introduced in the Esri Community post [An ArcGIS tutorial series for developing essential GIS skills for health workflows](https://community.esri.com/discussion/1241346/presenting-health-gis-curriculum).
 - Read [Location and exposure standards](../standards/overview.md) to plan how location will be stored.

@@ -31,3 +31,14 @@ document.querySelectorAll('.md-header label[role="button"]').forEach(label => {
     }
   });
 });
+
+// Print the conversation prompts alone. Normal browser printing retains the sources.
+const printGuide = document.querySelector('.gc-print-guide');
+if (printGuide) {
+  printGuide.hidden = false;
+  printGuide.addEventListener('click', () => {
+    document.body.classList.add('gc-brief');
+    window.print();
+  });
+  window.addEventListener('afterprint', () => document.body.classList.remove('gc-brief'));
+}

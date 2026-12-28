@@ -17,7 +17,7 @@
 
 - title: National ALS Disease Estimates (CDC/ATSDR)
   kind: Data sets
-  topics: [Mapping, Registries]
+  topics: [ALS surveillance, Mapping, Registries]
   scope: United States
   access: Public
   url: https://www.cdc.gov/als/php/als-disease-estimates/
@@ -25,7 +25,7 @@
 
 - title: State-Metro ALS Surveillance (CDC/ATSDR)
   kind: Programs
-  topics: [Mapping, Registries]
+  topics: [ALS surveillance, Mapping, Registries]
   scope: United States
   access: Public
   url: https://www.cdc.gov/als/abouttheregistrymain/state-metro-als-surveillance.html
@@ -33,11 +33,12 @@
 
 - title: Massachusetts ALS Registry
   kind: Programs
-  topics: [Registries, Mapping, Exposure]
+  topics: [ALS surveillance, Registries, Mapping, Exposure]
   scope: Massachusetts, United States
   access: Public
   url: https://www.mass.gov/info-details/als-surveillance-data-and-research-updates
-  note: Review statewide reporting methods and a study of area-level environmental factors in southeastern Massachusetts. The public reports summarize findings and protect individual records.
+  evidence_url: https://www.mass.gov/how-to/report-cases-of-als-to-the-ma-als-registry
+  note: Review statewide surveillance and environmental research. Massachusetts requires annual reporting from neurologists, hospitals and neurology clinics. The public reports summarize findings and protect individual records.
 
 - title: ALS Research Collaborative (ARC) Data Commons, ALS TDI
   kind: Data sets
@@ -133,3 +134,63 @@
   access: Public
   url: https://www.als.net/als-trial-navigator/map/
   note: Explore clinical trial locations worldwide. Confirm recruitment and eligibility with individual sites. Viewing the map is public, while saving bookmarks and notes requires an account.
+
+- title: California Neurodegenerative Disease Registry, ALS reporting
+  kind: Programs
+  topics: [ALS surveillance, Registries]
+  scope: California, United States
+  access: Public
+  url: https://cdph.ca.gov/chc/cdsrb/amyotrophic-lateral-sclerosis/
+  note: Check ALS reporting dates and provider guidance. The statewide registry covers multiple neurodegenerative diseases, with different start dates for each condition.
+
+- title: Louisiana ALS surveillance law
+  kind: Programs
+  topics: [ALS surveillance, Registries]
+  scope: Louisiana, United States
+  access: Public
+  url: https://www.legis.la.gov/legis/Law.aspx?d=1389326
+  note: Read the law directing the health department to establish ALS surveillance and require reporting. Verify operational status and available years with the department.
+
+- title: Maine ALS Incidence Registry
+  kind: Programs
+  topics: [ALS surveillance, Registries, Place history]
+  scope: Maine, United States
+  access: Public
+  url: https://www5.maine.gov/dhhs/about/rulemaking/rule-adoption-amyotrophic-lateral-sclerosis-incidence-registry-rule-10-144-cmr-chapter-175-2024-09-18
+  evidence_url: https://legislature.maine.gov/statutes/22/title22sec1412.html
+  note: Review mandatory case reporting, employment, residential history and diagnostic information. The registry rule also describes conditions for data release.
+
+- title: Michigan ALS case reporting
+  kind: Programs
+  topics: [ALS surveillance, Registries]
+  scope: Michigan, United States
+  access: Public
+  url: https://www.michigan.gov/mdhhs/keep-mi-healthy/epidemiology-and-genomics/chronicepi/amyotrophic-lateral-sclerosis
+  evidence_url: https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2025/06/03/als-reporting
+  note: Find statewide reporting guidance and the rule for confirmed ALS diagnoses. Check the start of mandatory reporting before comparing case counts over time.
+
+- title: New Jersey ALS and motor neuron disease reporting law
+  kind: Programs
+  topics: [ALS surveillance, Registries]
+  scope: New Jersey, United States
+  access: Public
+  url: https://pub.njleg.state.nj.us/Bills/2024/PL25/346_.HTM
+  note: Read the state requirements for confidential reporting and research sharing. Check whether an analysis includes other motor neuron diseases and which collection years are available.
+
+- title: New York State ALS and motor neuron disease registry law
+  kind: Programs
+  topics: [ALS surveillance, Registries]
+  scope: New York, United States
+  access: Public
+  url: https://www.nysenate.gov/legislation/laws/PBH/2021
+  evidence_url: https://www.nysenate.gov/legislation/laws/PBH/2022
+  note: Review who reports, timing and what remains reportable after a written opt-out. Check the available case definition and the completeness of demographic fields.
+
+- title: Vermont ALS Registry
+  kind: Programs
+  topics: [ALS surveillance, Registries, Place history]
+  scope: Vermont, United States
+  access: Public
+  url: https://www.healthvermont.gov/stats/registries/amyotrophic-lateral-sclerosis-registry
+  evidence_url: https://www.healthvermont.gov/sites/default/files/document/ALS_CaseReportingForm-12-27-23.pdf
+  note: Find provider reporting guidance and annual reports. The case form records years in town, earlier residence for recent movers, occupation and industry.

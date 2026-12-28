@@ -17,7 +17,7 @@ TYPES = {
     'Data sets': 'Data sets', 'Questionnaires': 'Question banks',
     'Tools': 'Tools & standards', 'Training': 'Training',
 }
-TOPICS = ['Care access', 'Exposure', 'Mapping', 'Place history', 'Registries', 'Standards']
+TOPICS = ['ALS surveillance', 'Care access', 'Exposure', 'Mapping', 'Place history', 'Registries', 'Standards']
 ACCESS = ['Public', 'Registration', 'Application', 'Contact', 'Varies']
 FIELDS = ['title', 'kind', 'topics', 'scope', 'access', 'note', 'url', 'evidence_url']
 

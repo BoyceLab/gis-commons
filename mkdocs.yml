@@ -53,6 +53,7 @@ nav:
   - Home: index.md
   - Field guide:
       - Geography and health: start/field.md
+      - Who gets ALS?: start/who-gets-als.md
       - GIS in plain language: start/gis-basics.md
       - Glossary: start/glossary.md
       - About GIS Commons: about/index.md

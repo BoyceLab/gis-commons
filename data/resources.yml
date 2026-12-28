@@ -411,3 +411,10 @@
   access: Public
   url: https://giscommons.boycedatascience.com/resources/approaching-participants/
   note: Practice introducing My Places, asking neutral follow-up questions and supporting communication choices. Distinguish help with typing from a proxy response and review privacy before sharing.
+- title: Who gets ALS and who gets counted?
+  kind: Training
+  topics: [ALS surveillance, Mapping, Registries]
+  scope: United States
+  access: Public
+  url: https://giscommons.boycedatascience.com/start/who-gets-als/
+  note: Compare incidence, prevalence and registry participation by age, sex, race, ethnicity and geography. Try a synthetic case ascertainment example and check state reporting sources.

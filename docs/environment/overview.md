@@ -24,7 +24,7 @@ Start with the [six exposure examples](examples.md), then use the [data source g
 
 | Question | Suggested design | Interpretation limit |
 |---|---|---|
-| Who develops ALS? | A population cohort with incident ALS, or a case-control study with controls from the same source population and comparable exposure windows | An ALS-only registry cannot estimate population disease risk on its own |
+| [Who develops ALS?](../start/who-gets-als.md) | A population cohort with incident ALS, or a case-control study with controls from the same source population and comparable exposure windows | An ALS-only registry cannot estimate population disease risk on its own |
 | Who progresses more slowly? | Repeated ALSFRS-R measurements linked to prespecified exposure windows, analyzed with a longitudinal model | Diagnosis, disability and moving may change exposure; account for time ordering and informative dropout |
 | Who survives longer? | Survival analysis with an explicit time origin, entry date and endpoint | If follow-up starts after onset or diagnosis, use delayed entry where appropriate and examine survivor selection |
 | What mechanism could explain an association? | Targeted exposure measurement followed by laboratory and omics studies | A shared molecular response is not proof that one chemical caused ALS |

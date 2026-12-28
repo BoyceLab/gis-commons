@@ -9,6 +9,9 @@ ArcGIS
 Buffer
 :   The area within a chosen distance of a feature.
 
+Case ascertainment
+:   How a study finds people who meet its case definition. The [ALS example](who-gets-als.md) shows how the sources used can affect who gets counted.
+
 Census tract
 :   A small statistical area defined by the Census Bureau, generally holding a few thousand residents.
 
@@ -48,6 +51,9 @@ GIS
 HIPAA
 :   The Health Insurance Portability and Accountability Act, the United States law whose Privacy Rule lists geographic identifiers among the elements that make health information identifiable.
 
+Incidence
+:   New cases in a defined population over a specified period. State whether the event is symptom onset, first diagnosis or another defined event.
+
 IRB
 :   Institutional review board, the committee that reviews research involving human participants.
 
@@ -65,6 +71,9 @@ OMOP CDM
 
 Ontology
 :   A structured vocabulary in which each concept has an identifier, a definition, and stated relationships to other concepts.
+
+Prevalence
+:   The proportion of a population living with a condition at a given point or during a defined period. This includes people diagnosed earlier who still have the condition.
 
 Raster
 :   Gridded data in which each cell holds a value.

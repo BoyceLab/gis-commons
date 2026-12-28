@@ -1,6 +1,6 @@
 # GIS Commons
 
-[Visit GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [My Places](https://giscommons.boycedatascience.com/my-places/) · [Approaching participants](https://giscommons.boycedatascience.com/resources/approaching-participants/) · [Draft questions](https://giscommons.boycedatascience.com/resources/questions/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
+[Visit GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [My Places](https://giscommons.boycedatascience.com/my-places/) · [Approaching participants](https://giscommons.boycedatascience.com/resources/approaching-participants/) · [Question bank downloads](https://giscommons.boycedatascience.com/resources/questions/) · [Who gets ALS?](https://giscommons.boycedatascience.com/start/who-gets-als/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
 
 GIS Commons is an independent educational prototype developed by Danielle Boyce. It does not represent ALS TDI, GeoALS, Esri or other listed organizations. Inclusion does not imply endorsement.
 
@@ -39,7 +39,7 @@ To add or remove an entry, edit one YAML list. Use `data/teams.yml` for research
 ```
 
 - Choose a kind from People, Programs, Data sets, Questionnaires, Tools or Training.
-- Choose topics from Care access, Exposure, Mapping, Place history, Registries or Standards.
+- Choose topics from ALS surveillance, Care access, Exposure, Mapping, Place history, Registries or Standards.
 - Use Public, Registration, Application, Contact or Varies for access to the described material. A public overview does not imply open participant data.
 - Check the provider's source. Include the optional `evidence_url` if a second page documents the fields or methods. A list of study sites alone cannot establish collection of residential histories.
 - Keep draft questions and synthetic data explicitly labeled. Use only public professional references for people. Avoid ranking or recommending organizations.

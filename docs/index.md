@@ -11,7 +11,7 @@ hide: [navigation, toc, path]
 
 # Place, environment <br>and health
 
-Explore how researchers use maps to study access to care and environmental exposures in ALS and other neurodegenerative diseases.
+Use maps to explore who develops ALS and other neurodegenerative diseases, what people encounter at home and work, and how far they travel for care.
 
 <div class="gc-actions" markdown="1">
 
@@ -67,7 +67,7 @@ Explore a fictional timeline or start your own environmental history questionnai
 
 ### [What can a map tell us?](start/field.md)
 
-Compare access to clinics, patterns of enrollment and possible environmental exposures. Each question calls for different data.
+Start with [who gets ALS and who gets counted](start/who-gets-als.md). Learn how diagnosis, reporting and enrollment shape a map.
 
 [Explore maps and stories](maps/tools.md)
 
