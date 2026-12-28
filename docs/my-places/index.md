@@ -10,7 +10,7 @@ A life beyond the home address. Explore Morgan’s fictional map and timeline of
 
 ## My environmental history questionnaire {#questionnaire}
 
-Record homes, workplaces, routines and possible exposures. Save your answers locally or review a summary before sharing.
+My Places is not a research study. Document your residential history for your own records. Save it on your device and decide whether to share a summary.
 
 ## Question bank {#bank}
 
@@ -22,4 +22,4 @@ Compare study questions about water, work and residential history. Check the sou
 
 ## Interview template {#template}
 
-Choose and edit prompts, then print an interview guide or save the questions as a CSV.
+Choose prompts to help someone record their own history. Print the interview guide or save questions as a CSV.

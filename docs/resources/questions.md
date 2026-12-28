@@ -2,7 +2,9 @@
 
 ## My Places full question bank
 
-[Open My Places](../my-places/index.md) to follow Morgan’s illustrated timeline and try the personal questionnaire. The full bank includes **473 entries**. Of those, 400 describe questions and measures from sources such as forms, data dictionaries and study reports. The other 73 are suggested prompts for review. The [crosswalk](../my-places/index.md#compare) shows what you can compare across sources.
+[Open My Places](../my-places/index.md) to explore Morgan’s illustrated timeline or [record your own residential history](../my-places/index.md#questionnaire). **My Places is not a research study.** You decide whether to share your summary.
+
+The full bank includes **473 entries**. Of those, 400 describe questions and measures from sources such as forms, data dictionaries and study reports. The other 73 are suggested prompts for review. The [crosswalk](../my-places/index.md#compare) shows what you can compare across sources.
 
 [Download all 473 entries (CSV)](../my-places/My_Places_crosswalk.csv){ .gc-action download="My_Places_crosswalk.csv" }
 

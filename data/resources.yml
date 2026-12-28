@@ -403,7 +403,7 @@
   scope: Global
   access: Public
   url: https://giscommons.boycedatascience.com/my-places/
-  note: Explore a fictional map, fill out a personal questionnaire or compare questions across studies. Includes a searchable bank, crosswalk and editable interview template. Suggested prompts are unvalidated.
+  note: Record your own residential history or explore a fictional map. My Places is not a research study. The separate question bank and interview template include unvalidated prompts.
 - title: Approaching participants about environmental history
   kind: Training
   topics: [Place history, Exposure, Registries]

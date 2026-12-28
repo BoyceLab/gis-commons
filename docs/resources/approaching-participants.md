@@ -1,14 +1,14 @@
 # Approaching participants
 
-Start with the [My Places questionnaire](../my-places/index.md#questionnaire) or show [Morgan’s fictional timeline](../my-places/index.md) before asking for any personal details.
+**My Places is not a research study.** People can use the [questionnaire](../my-places/index.md#questionnaire) to document their own residential history. Offer to show [Morgan’s fictional timeline](../my-places/index.md) first.
 
 <button type="button" class="md-button gc-print-guide" hidden>Print conversation guide</button>
 
 ## An invitation you can adapt
 
-> “Could we talk about a place you remember and what an ordinary day was like there? It’s fine to estimate dates, skip questions or stop. You decide what to share. Would you like to start on your own, go through the questions together or leave this for another time?”
+> “Would you like to make a record of where you’ve lived? This is not a research study. You can do it on your own or we can go through it together. It’s fine to estimate dates, skip questions or stop. You decide what to share.”
 
-For research, explain who is asking, why, how long it takes and who will see and use the answers. Follow the study’s consent process. Opening My Places does not enroll anyone in research.
+If adapting prompts for a separate study, use that study’s consent and data collection process. Explain the purpose, time involved and who will see the answers.
 
 ## Ask about one place at a time
 

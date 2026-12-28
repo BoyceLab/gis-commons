@@ -48,7 +48,7 @@ Use maps to explore who develops ALS and other neurodegenerative diseases, what 
 
 ### [My Places toolkit](my-places/index.md)
 
-Explore a fictional timeline or start your own environmental history questionnaire.
+Explore a fictional timeline or document your own residential history. **My Places is not a research study.**
 
 [Approaching participants](resources/approaching-participants.md) · [Search all 473 entries](my-places/index.md#bank)
 
