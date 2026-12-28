@@ -397,3 +397,17 @@
   access: Public
   url: https://giscommons.boycedatascience.com/training/linkage/
   note: Interactive exercise with synthetic data. Compare two ways to assign an air pollution estimate and see how missing addresses change the result. Includes two CSV files.
+- title: My Places environmental history toolkit
+  kind: Questionnaires
+  topics: [Place history, Exposure, Mapping]
+  scope: Global
+  access: Public
+  url: https://giscommons.boycedatascience.com/my-places/
+  note: Explore a fictional map, fill out a personal questionnaire or compare questions across studies. Includes a searchable bank, crosswalk and editable interview template. Suggested prompts are unvalidated.
+- title: Approaching participants about environmental history
+  kind: Training
+  topics: [Place history, Exposure, Registries]
+  scope: Global
+  access: Public
+  url: https://giscommons.boycedatascience.com/resources/approaching-participants/
+  note: Practice introducing My Places, asking neutral follow-up questions and supporting communication choices. Distinguish help with typing from a proxy response and review privacy before sharing.

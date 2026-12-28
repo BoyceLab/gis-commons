@@ -1,6 +1,6 @@
 # GIS Commons
 
-[Visit GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [Question bank](https://giscommons.boycedatascience.com/resources/questions/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
+[Visit GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [My Places](https://giscommons.boycedatascience.com/my-places/) · [Approaching participants](https://giscommons.boycedatascience.com/resources/approaching-participants/) · [Draft questions](https://giscommons.boycedatascience.com/resources/questions/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
 
 GIS Commons is an independent educational prototype developed by Danielle Boyce. It does not represent ALS TDI, GeoALS, Esri or other listed organizations. Inclusion does not imply endorsement.
 
@@ -12,11 +12,16 @@ The site starts with health geography, then uses ALS and other neurodegenerative
 |---|---|
 | Field guide, glossary and site policies | `docs/start/`, `docs/about/` |
 | Directory and original draft questions | `docs/resources/`, `data/*.yml`, `scripts/directory.py` |
+| My Places and participant guide | `docs/my-places/`, `scripts/my_places.py`, `docs/resources/approaching-participants.md` |
 | Maps, StoryMaps and videos | `docs/maps/`, `data/videos.yml`, `scripts/generate.py` |
 | Research methods, data sources and privacy | `docs/environment/`, `docs/standards/`, `docs/governance/` |
 | Collaboration and proposal examples | `docs/work/`, `docs/grants/` |
 | Training and synthetic exercise | `docs/start/learning-paths.md`, `docs/esri/`, `docs/training/`, `docs/assets/linkage.*` |
 | Navigation and shared presentation | `mkdocs.yml`, `overrides/main.html`, `docs/assets/` |
+
+## Maintain My Places
+
+Keep only the blank, self-contained HTML toolkit in `docs/my-places/`. The build adds site navigation to the online version and leaves the offline download untouched. The Markdown overview gives site search direct links into the toolkit. When updating the HTML, check the section links, the offline download and a local save and restore with fictional answers. Never commit completed questionnaires.
 
 ## Edit the directory
 

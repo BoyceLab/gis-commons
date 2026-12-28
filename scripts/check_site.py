@@ -18,6 +18,9 @@ class Page(HTMLParser):
         attrs = dict(attributes)
         if 'id' in attrs:
             self.ids.add(attrs['id'])
+        # My Places routes section links by URL fragment.
+        if tag == 'section' and attrs.get('data-page'):
+            self.ids.add(attrs['data-page'])
         if tag == 'li' and 'data-kind' in attrs:
             self.types[attrs['data-kind']] += 1
         attr = {'a': 'href', 'img': 'src', 'script': 'src', 'iframe': 'src', 'link': 'href'}.get(tag)

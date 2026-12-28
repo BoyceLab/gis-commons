@@ -30,7 +30,7 @@ extra:
   generator: false
 extra_css: [assets/extra.css, assets/linkage.css]
 extra_javascript: [assets/extra.js, assets/directory.js, assets/linkage.js]
-hooks: [scripts/directory.py]
+hooks: [scripts/directory.py, scripts/my_places.py]
 markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
@@ -60,7 +60,9 @@ nav:
       - Suggest a resource: about/contribute.md
   - Directory:
       - Resource directory: resources/index.md
-      - Question bank: resources/questions.md
+      - My Places toolkit: my-places/index.md
+      - Approaching participants: resources/approaching-participants.md
+      - Question bank downloads: resources/questions.md
       - Data source guide: environment/data-sources.md
       - Standards communities: standards/communities.md
   - Maps & stories:

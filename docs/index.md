@@ -16,7 +16,8 @@ Explore how researchers use maps to study access to care and environmental expos
 <div class="gc-actions" markdown="1">
 
 [Browse resources](resources/index.md){ .gc-action }
-[Start with GIS basics](start/gis-basics.md){ .gc-text-link }
+[Open My Places](my-places/index.md){ .gc-action .gc-places-link }
+[GIS basics](start/gis-basics.md){ .gc-text-link }
 
 </div>
 </div>
@@ -39,6 +40,20 @@ Explore how researchers use maps to study access to care and environmental expos
 [:material-clipboard-text-outline: Question banks](resources/index.md?kind=Questionnaires){ .gc-questions }
 [:material-layers-triple-outline: Tools & standards](resources/index.md?kind=Tools){ .gc-tools }
 [:material-school-outline: Training](resources/index.md?kind=Training){ .gc-training }
+
+</div>
+<div class="gc-places" markdown="1">
+<svg viewBox="0 0 46 46" aria-hidden="true"><path d="M2 12l13-6 16 6 13-6v30l-13 6-16-6-13 6z" fill="#ead8f0"/><path d="M15 6v30l16 6V12z" fill="#c6a3d5"/><path d="M23 32C19 26 10 19 10 13a13 13 0 0 1 26 0c0 6-9 13-13 19" fill="#83348f"/><circle cx="23" cy="13" r="5" fill="white"/></svg>
+<div markdown="1">
+
+### [My Places toolkit](my-places/index.md)
+
+Explore a fictional timeline or start your own environmental history questionnaire.
+
+[Approaching participants](resources/approaching-participants.md) · [Search all 473 entries](my-places/index.md#bank)
+
+</div>
+[Download full bank (CSV)](my-places/My_Places_crosswalk.csv){ .gc-action download="My_Places_crosswalk.csv" }
 
 </div>
 </section>

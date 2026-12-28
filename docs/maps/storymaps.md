@@ -13,7 +13,7 @@ A home near a river may draw drinking water from a distant system. Two people wo
 <iframe title="The places we carry, ALS, MND and environmental exposures" src="https://storymaps.arcgis.com/stories/731d6a18d2f24da78ba1ccb89a678597" loading="lazy" allowfullscreen></iframe>
 </details>
 
-Choose a location in the story. Which dates, activities or water sources would you need to ask about? Compare the [draft question bank](../resources/questions.md) with [published instruments](../resources/index.md?kind=Questionnaires).
+Try it in [My Places](../my-places/index.md). Follow Morgan from home to a repair shop and a farm. What would you ask about each place? Compare [sample questions](../my-places/index.md#bank) or practice [introducing the questionnaire](../resources/approaching-participants.md).
 
 ## Patterns of Care in the U.S.
 

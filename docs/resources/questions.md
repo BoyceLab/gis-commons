@@ -1,8 +1,18 @@
-# Draft survey questions
+# Environmental history question banks
+
+## My Places full question bank
+
+[Open My Places](../my-places/index.md) to follow Morgan’s illustrated timeline and try the personal questionnaire. The full bank includes **473 entries** covering study questions, descriptions of how studies recorded information and suggested prompts. The [crosswalk](../my-places/index.md#compare) shows what you can compare across sources.
+
+[Download all 473 entries (CSV)](../my-places/My_Places_crosswalk.csv){ .gc-action download="My_Places_crosswalk.csv" }
+
+[Search the full bank](../my-places/index.md#bank) · [Approaching participants](approaching-participants.md) · [Edit interview prompts](../my-places/index.md#template)
+
+## GIS Commons short set
 
 These 25 original questions are **unvalidated drafts** for registry teams to review with participants and caregivers. Select the modules that fit your research question. This page does not collect responses.
 
-[Download the editable question bank (CSV)](question-bank.csv){ .gc-action download="question-bank.csv" }
+[Download 25 draft questions (CSV)](question-bank.csv){ .gc-action download="question-bank.csv" }
 
 The CSV includes field names, response choices, time periods, repeat instructions and skip rules. [Published questionnaires](index.md?kind=Questionnaires) offer other approaches to compare before you adapt wording.
 

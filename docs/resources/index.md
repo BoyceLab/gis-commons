@@ -7,7 +7,7 @@ hide: [toc, navigation, path]
 
 Search by name, country or subject. Results appear in alphabetical order.
 
-[Draft survey questions](questions.md) · [Compare environmental data](../environment/data-sources.md) · [Suggest an addition](../about/contribute.md)
+[My Places toolkit](../my-places/index.md) · [Approaching participants](approaching-participants.md) · [Question bank downloads](questions.md) · [Compare environmental data](../environment/data-sources.md) · [Suggest an addition](../about/contribute.md)
 
 <details class="gc-key">
 <summary>What does access mean?</summary>
