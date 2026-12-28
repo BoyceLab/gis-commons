@@ -10,7 +10,7 @@ The full bank includes **473 entries**. Of those, 400 describe questions and mea
 
 [Search the full bank](../my-places/index.md#bank) · [Approaching participants](approaching-participants.md) · [Edit interview prompts](../my-places/index.md#template)
 
-## GIS Commons short set
+## ALS GIS Commons short set {#gis-commons-short-set}
 
 These 25 original questions are **unvalidated drafts** for registry teams to review with participants and caregivers. Select the modules that fit your research question. This page does not collect responses.
 

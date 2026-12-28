@@ -1,6 +1,6 @@
 # ArcGIS tools and training
 
-This independent guide links to Esri’s product documentation and training. GIS Commons does not represent Esri. For other options, see [open source tools](../start/learning-paths.md#open-source-tools) or [browse the directory](../resources/index.md?kind=Tools).
+This independent guide links to Esri’s product documentation and training. ALS GIS Commons does not represent Esri. For other options, see [open source tools](../start/learning-paths.md#open-source-tools) or [browse the directory](../resources/index.md?kind=Tools).
 
 [Jump to training](#training-resources) · [Learn StoryMaps](#learn-arcgis-storymaps) · [Explore development tools](#products-for-analysis-and-development)
 

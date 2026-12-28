@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block announce %}
-<strong>Independent prototype.</strong> GIS Commons does not represent ALS TDI, GeoALS or Esri.
+<strong>Independent prototype.</strong> This site does not represent ALS TDI, GeoALS or Esri.
 {% endblock %}
 {% block header %}
 <header class="md-header" data-md-component="header">
@@ -8,7 +8,7 @@
     <label class="md-header__button md-icon" for="__drawer" aria-label="Open navigation" role="button" tabindex="0">
       {% include ".icons/material/menu.svg" %}
     </label>
-    <a class="gc-brand" href="{{ nav.homepage.url | url }}" aria-label="GIS Commons home" data-md-component="logo">
+    <a class="gc-brand" href="{{ nav.homepage.url | url }}" aria-label="{{ config.site_name | e }} home" data-md-component="logo">
       <img src="{{ config.theme.logo | url }}" width="40" height="40" alt="">
       <span>{{ config.site_name }}</span>
     </a>
@@ -26,7 +26,7 @@
 <footer class="gc-footer">
   <div class="md-grid">
     <div class="gc-footer-links">
-      <a href="{{ nav.homepage.url | url }}">GIS Commons</a>
+      <a href="{{ nav.homepage.url | url }}">{{ config.site_name }}</a>
       <a href="{{ 'about/' | url }}">About</a>
       <a href="{{ 'governance/privacy/' | url }}">Location privacy</a>
       <a href="{{ 'about/acknowledgements/' | url }}">Sources and credits</a>

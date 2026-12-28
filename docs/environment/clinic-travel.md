@@ -13,7 +13,7 @@ A clinic across the river can be closer in miles and harder to reach. To study a
 [Esri’s account of the GeoALS maps](https://www.esri.com/en-us/industries/blog/articles/using-gis-to-elevate-clinic-quality-and-improve-care-for-als-mnd-patients) looks at gaps in coverage. A [National ALS Registry analysis](https://pubmed.ncbi.nlm.nih.gov/29262737/) used city of residence to study proximity to multidisciplinary clinics. Check the population, origin, destination and distance measure before comparing results.
 
 ??? example "Does exactly 90 minutes count?"
-    The ARC draft caption includes trips of exactly 90 minutes in its longest category. The legend uses more than 90 minutes. Confirm the rule before quoting a percentage. The GIS Commons exercise counts exactly 90 minutes as within 90 minutes. [Try the cutoff with synthetic data](../training/clinic-access.md#check-the-denominator).
+    The ARC draft caption includes trips of exactly 90 minutes in its longest category. The legend uses more than 90 minutes. Confirm the rule before quoting a percentage. The ALS GIS Commons exercise counts exactly 90 minutes as within 90 minutes. [Try the cutoff with synthetic data](../training/clinic-access.md#check-the-denominator).
 
 ## Choose the measure
 
@@ -26,7 +26,7 @@ A clinic across the river can be closer in miles and harder to reach. To study a
 
 ## Calculate a one-way drive time {#calculate}
 
-This is an independent GIS Commons method. The original projects may have used different settings.
+ALS GIS Commons developed this example independently. The original projects may have used different settings.
 
 1. **Set the date and origin.** Choose one observation per person and date or one per area. Use the residence in effect on that date. If only a tract is available, document how you chose its representative point. Check how much the estimate changes with another point.
 2. **Define the destination list.** Start from a [clinic directory](../maps/tools.md#als-clinic-advisor). Verify the service, operating dates, referral requirements, accessibility and whether the site was accepting patients. Include eligible sites across state lines. Save the list version and verification date.
@@ -55,7 +55,7 @@ Run a separate analysis for each service. For trial access, verify which sites w
 
 ## Document and share the result {#share}
 
-Use these two editable templates together. They are GIS Commons examples for planning a project.
+Use these two editable templates from ALS GIS Commons to plan a project.
 
 - [Methods worksheet (CSV)](clinic-travel-worksheet.csv){ download="clinic-travel-worksheet.csv" } records one scenario per copy. Save the destination list, network settings, eligibility rules and exact cutoffs.
 - [Field dictionary (CSV)](clinic-travel-fields.csv){ download="clinic-travel-fields.csv" } links route estimates to [questions C1–C4](../resources/questions.md#travel-to-care) and area measures. Keep one row per origin and scenario for modeled access. Store reported experiences separately and allow multiple area measures for the same observation. Compare times only for the same origin, clinic and period.

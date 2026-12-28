@@ -1,5 +1,4 @@
 ---
-title: Geography and health
 hide: [navigation, toc, path]
 ---
 
@@ -9,9 +8,9 @@ hide: [navigation, toc, path]
 
 <p class="gc-kicker">Geographic information systems</p>
 
-# Place, environment <br>and health
+# The geography <br>of ALS {#place-environment-and-health}
 
-Use maps to explore who develops ALS and other neurodegenerative diseases, what people encounter at home and work, and how far they travel for care.
+Use maps to explore who develops amyotrophic lateral sclerosis (ALS), what people encounter at home and work, and how far they travel for care.
 
 <div class="gc-actions" markdown="1">
 
@@ -60,7 +59,7 @@ Explore a fictional timeline or document your own residential history. **My Plac
 
 <section class="gc-guides" markdown="1">
 
-## From maps to research
+## From maps to ALS research {#from-maps-to-research}
 
 <div class="gc-paths" markdown="1">
 <div markdown="1">

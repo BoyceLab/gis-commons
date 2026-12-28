@@ -1,10 +1,10 @@
-# GIS Commons
+# ALS GIS Commons
 
-[Visit GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [My Places](https://giscommons.boycedatascience.com/my-places/) · [Approaching participants](https://giscommons.boycedatascience.com/resources/approaching-participants/) · [Question bank downloads](https://giscommons.boycedatascience.com/resources/questions/) · [Who gets ALS?](https://giscommons.boycedatascience.com/start/who-gets-als/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
+[Visit ALS GIS Commons](https://giscommons.boycedatascience.com/) · [Resource directory](https://giscommons.boycedatascience.com/resources/) · [My Places](https://giscommons.boycedatascience.com/my-places/) · [Approaching participants](https://giscommons.boycedatascience.com/resources/approaching-participants/) · [Question bank downloads](https://giscommons.boycedatascience.com/resources/questions/) · [Who gets ALS?](https://giscommons.boycedatascience.com/start/who-gets-als/) · [Synthetic training lab](https://giscommons.boycedatascience.com/training/linkage/)
 
-GIS Commons is an independent educational prototype developed by Danielle Boyce. It does not represent ALS TDI, GeoALS, Esri or other listed organizations. Inclusion does not imply endorsement.
+ALS GIS Commons is an independent educational prototype developed by Danielle Boyce. It does not represent ALS TDI, GeoALS, Esri or other listed organizations. Inclusion does not imply endorsement.
 
-The site starts with health geography, then uses ALS and other neurodegenerative diseases to explore access to care, registry participation and environmental research.
+The site brings together maps, data sets, question banks and training for amyotrophic lateral sclerosis (ALS) research. It introduces geographic information systems (GIS) through examples of environmental exposures, registry participation and access to care. Many methods also apply to other neurodegenerative diseases.
 
 ## Find the content
 

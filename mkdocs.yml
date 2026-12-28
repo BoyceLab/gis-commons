@@ -1,7 +1,7 @@
-site_name: GIS Commons
-site_description: An independent guide to geography and health. Explore tools, data sets, researchers and questionnaires for ALS, other neurodegenerative diseases and environmental research.
+site_name: ALS GIS Commons
+site_description: Explore maps, data sets, research teams and questionnaires for studying amyotrophic lateral sclerosis (ALS), environmental exposures and access to care.
 site_url: https://giscommons.boycedatascience.com/
-copyright: GIS Commons · Danielle Boyce · Original content CC BY 4.0. Linked resources retain their own credits and terms.
+copyright: ALS GIS Commons · Danielle Boyce · Original content CC BY 4.0. Linked resources retain their own credits and terms.
 theme:
   name: material
   custom_dir: overrides
@@ -56,7 +56,7 @@ nav:
       - Who gets ALS?: start/who-gets-als.md
       - GIS in plain language: start/gis-basics.md
       - Glossary: start/glossary.md
-      - About GIS Commons: about/index.md
+      - About ALS GIS Commons: about/index.md
       - Sources and credits: about/acknowledgements.md
       - Suggest a resource: about/contribute.md
   - Directory:

@@ -376,14 +376,14 @@
   url: https://als-geospatial-hub-nonprofit.hub.arcgis.com/pages/the-people
   evidence_url: https://www.geoals.org/
   note: Meet the Mappers introduces the volunteer contributors to GeoALS maps and stories, including the work of founder Pat Dolan. Check the credits on individual projects.
-- title: GIS Commons draft survey questions
+- title: ALS GIS Commons draft survey questions
   kind: Questionnaires
   topics: [Place history, Care access, Exposure]
   scope: Global
   access: Public
   url: https://giscommons.boycedatascience.com/resources/questions/
   note: Download 25 original unvalidated draft items for registry planning. Review the response options, repeat rules and timing with community members before use.
-- title: GIS Commons residential history lab
+- title: ALS GIS Commons residential history lab
   kind: Training
   topics: [Place history, Exposure, Mapping]
   scope: Global

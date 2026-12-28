@@ -46,7 +46,7 @@ If a conversation is easier, [choose prompts in the interview template](../my-pl
 
 Ask only for [necessary location details](../governance/privacy.md). Use fictional examples for practice and approved systems for research.
 
-<p class="gc-print-credit">My Places · Independent GIS Commons guide · giscommons.boycedatascience.com/my-places/</p>
+<p class="gc-print-credit">My Places · An independent guide from ALS GIS Commons · giscommons.boycedatascience.com/my-places/</p>
 
 <div class="gc-guide-more" markdown="1">
 

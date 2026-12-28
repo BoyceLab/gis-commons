@@ -1,6 +1,10 @@
-# About GIS Commons
+---
+title: About
+---
 
-GIS Commons is an independent educational project by **Danielle Boyce**. It brings together geographic information systems (GIS), environmental epidemiology and biomedical informatics. The examples draw on ALS and other neurodegenerative diseases.
+# About ALS GIS Commons {#about-gis-commons}
+
+ALS GIS Commons is an independent educational project by **Danielle Boyce**. It brings together maps, data sets and research tools for studying amyotrophic lateral sclerosis (ALS). Learn how researchers use geographic information systems (GIS) to study who develops ALS, environmental exposures and access to care. Many of these methods also apply to other neurodegenerative diseases.
 
 **Independence and affiliations.** Danielle works at the ALS Therapy Development Institute (ALS TDI) and serves on the GeoALS board. She developed this prototype in a personal capacity. The content does not represent ALS TDI, GeoALS, Esri or any other organization listed here. Inclusion does not imply endorsement in either direction.
 

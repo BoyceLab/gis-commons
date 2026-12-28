@@ -1,6 +1,6 @@
 # Acknowledgements and sources
 
-Each [directory entry](../resources/index.md) links to its own evidence. The resources below provide additional background. See [About GIS Commons](index.md) for Danielle Boyce’s affiliations, selection criteria and the independence statement.
+Each [directory entry](../resources/index.md) links to its own evidence. The resources below provide additional background. See [About ALS GIS Commons](index.md) for Danielle Boyce’s affiliations, selection criteria and the independence statement.
 
 ## Research and data sources
 

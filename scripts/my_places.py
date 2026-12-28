@@ -3,6 +3,7 @@ import csv
 import io
 import json
 import re
+from html import escape
 from pathlib import Path
 
 from mkdocs.structure.files import File
@@ -10,12 +11,12 @@ from mkdocs.structure.files import File
 from mkdocs.exceptions import PluginError
 
 FILE = 'My_Places_Environmental_History_Toolkit.html'
-BAR = f'''<div class="commons" role="navigation" aria-label="GIS Commons">
+BAR = '''<div class="commons" role="navigation" aria-label="{site_name}">
   <div class="wrap">
-    <a href="../"><span aria-hidden="true">← </span>GIS Commons</a>
+    <a href="../"><span aria-hidden="true">← </span>{site_name}</a>
     <a href="../resources/approaching-participants/" target="_blank" rel="noopener noreferrer"
        aria-label="Approaching participants (opens in a new tab)">Approaching participants <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M3 2h7v7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-    <a href="./{FILE}" download>Download blank toolkit <span aria-hidden="true">↓</span></a>
+    <a href="./{toolkit}" download>Download blank toolkit <span aria-hidden="true">↓</span></a>
   </div>
 </div>'''
 STYLE = '''<style>
@@ -31,9 +32,9 @@ STYLE = '''<style>
 }
 @media(min-width:681px) {.offline-link {display:none}}
 </style>'''
-CREDIT = f'''<div class="wrap">
-  <a class="offline-link" href="./{FILE}" download>Download blank toolkit ↓</a>
-  <span>GIS Commons is independent. It does not represent ALS TDI, GeoALS, Esri or any listed organization.</span>
+CREDIT = '''<div class="wrap">
+  <a class="offline-link" href="./{toolkit}" download>Download blank toolkit ↓</a>
+  <span>{site_name} is independent. It does not represent ALS TDI, GeoALS, Esri or any listed organization.</span>
 </div>'''
 # The original hash router interprets #main as a request to return to the map.
 SKIP = '''<script>
@@ -49,8 +50,12 @@ def on_post_page(output, page, config, **kwargs):
         return output
     # Material indexes the Markdown overview. Keep theme scripts off the form.
     html = Path(page.file.abs_src_path).with_name(FILE).read_text(encoding='utf-8')
-    for marker, value in (('</head>', STYLE), ('<header>', BAR),
-                          ('</footer>', CREDIT), ('</body>', SKIP)):
+    site_name = escape(config.site_name)
+    html = html.replace('</title>', f' | {site_name}</title>', 1)
+    for marker, value in (('</head>', STYLE),
+                          ('<header>', BAR.format(site_name=site_name, toolkit=FILE)),
+                          ('</footer>', CREDIT.format(site_name=site_name, toolkit=FILE)),
+                          ('</body>', SKIP)):
         if html.count(marker) != 1:
             raise PluginError(f'Check the My Places integration at {marker}')
         html = html.replace(marker, value + marker)
