@@ -1,11 +1,33 @@
 name: Check links
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/links.yml]
   schedule: [{cron: "41 8 1 * *"}]
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2
-        with: {args: "--no-progress --exclude-mail docs data README.md", fail: false}
+        id: links
+        with:
+          args: --no-progress --timeout 15 --max-retries 1 docs data README.md
+          fail: false
+      - name: Verify the link checker ran
+        env:
+          LYCHEE_CODE: ${{ steps.links.outputs.exit_code }}
+        run: |
+          # Link findings are advisory. Invocation errors may also exit 2.
+          if ! grep -E 'Total[[:space:]]*\|[[:space:]]*[1-9][0-9]*' lychee/out.md; then
+            echo "::error::Lychee did not produce a link count. Check the command and inputs."
+            exit 1
+          fi
+          case "$LYCHEE_CODE" in
+            0) ;;
+            2) echo "::warning::Review the links flagged in the job summary." ;;
+            *) echo "::error::Lychee failed with exit code $LYCHEE_CODE"; exit 1 ;;
+          esac
